@@ -2,7 +2,7 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from physical mechanisms to writing, visual design, final-size review and APS submission formats. Also use for paper code release, independent numerical reproduction and Lean formal verification. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
@@ -26,6 +26,8 @@ Begin with the scientific question. Ask what physical change would explain the o
 Apply the author's [section structure](references/branch-writing.md#introduction) to full drafts, substantive rewrites and the corresponding sections, including Letters. **Introduction, at least five paragraphs.** Open with the concrete field background. Spend the first three or four paragraphs on the development from original work to the closest theory or experiment. In paragraph four or five, respectively, derive the central problem. Then give our answer, the idea behind it and a brief account of how the paper establishes it. **[Conclusions](references/branch-writing.md#conclusion), at least three paragraphs.** Use the first two to interpret the answer and the specific contributions. Close with what they change and the research questions that follow. Count real paragraphs and check their roles before delivery. Preserve the scope of translations and local edits.
 
 Give [every abstract](references/abstract-narrative.md) a concrete scientific tension, a concise account of the work and its contribution, and a reason it matters. Allow modest overruns in early drafts. Keep length checks separate from writing. Explain the physics through the core equations. Collect numerical detail and auxiliary derivations in a linked appendix. In [supporting material](references/prose-conventions.md#citations-in-supporting-material), use numbered citations at the claim. Keep journal names, volume and issue strings and raw identifiers out of the prose. Verify the reference list.
+
+**[Read the assembled paper across sections](references/prl-direct-prose.md#final-manuscript-pass).** Follow each major finding from its premises to the conclusion. Read paragraph endings together for a habit of qualifying every explanation, even in affirmative sentences with different wording. Carry established conditions forward. Keep a qualification where removing it in context would change the inference. Let a mechanism lead to its consequence or end the explanation there. Replace praise with the specific comparison or design choice that matters. Judge by scientific function, preserving technical terms, real uncertainty and the conditions needed by independent readers. Respect limited edits and faithful translations.
 
 ## Follow the task
 

@@ -159,7 +159,7 @@ An ending on a new observable, a useful boundary, or a concrete prediction can b
 - A causal explanation needs a derivation or discriminating evidence. Otherwise describe a correlation, consistency, constraint, or supported candidate explanation accurately.
 - Replace “significant improvement” with the measured or proven improvement when known. Do not infer statistical significance from a descriptive adjective.
 - Avoid unsupported “first,” “universal,” “scalable,” “robust,” or “quantum advantage.” Clarify the actual metric and model. A better approximation guarantee need not establish runtime speedup, and a faster subroutine need not establish end-to-end advantage.
-- Delete repeated background and self-praise before deleting conditions, objects, or reasoning. Do not equate natural writing with an arbitrary ban on individual words.
+- Test praise by removing it. Even a defensible assessment may add nothing when the finding already speaks for itself. Preserve terms with a precise technical meaning. Give the abstract the conditions it needs to stand alone. Carry those conditions through the argument where appropriate without turning every explanation into a statement of scope.
 - If an independent secondary result is essential, state its shared scientific purpose explicitly; otherwise move it to the body. Do not invent a theorem connecting independent claims.
 
 ## Check the delivered abstract against the paper

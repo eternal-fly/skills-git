@@ -1,6 +1,6 @@
 # Remove Defensive Prose: Let the Physical Results Carry the Argument
 
-Use the final read to check what the paragraph establishes. A passage that already names the finding, its conditions and its physical meaning can stand as written. The same judgment applies in the manuscript's requested language.
+Use the [final manuscript pass](#final-manuscript-pass) to check the argument across sections as well as individual paragraphs. A passage that already names the finding, its conditions and its physical meaning can stand as written. The same judgment applies in the manuscript's requested language.
 
 ## Omit unfinished work instead of describing its absence
 
@@ -8,7 +8,7 @@ Use the final read to check what the paragraph establishes. A passage that alrea
 
 Write the scientific work actually completed, the result it supports, and its physical meaning. Delete statements whose only content is what this paper does not claim, has not solved, has not proved, has not tested, or has not operated or deployed. The omission rule also covers work closely related to the central question; it is not limited to unrelated extensions or repeated disclaimers.
 
-Do not leave these statements in an impersonal form such as "remains unresolved", "has not been jointly deployed", "does not yet constitute a validated protocol", "remains to be verified", or "future work should". Do not preserve their meaning under a synonym, move them into the conclusion or Supplement, or replace them with a promise of work that has not been performed. If a sentence contains only an unfinished task, delete it without inventing a replacement result. Discuss an inventory of open problems, limitations, or future tasks only when the user explicitly requests that separate content.
+Changing the wording or moving the same defense into the conclusion or Supplement leaves the problem in place. Omit boilerplate about other settings, future tests or possible complications. When a missing comparison changes what can be inferred, explain the specific ambiguity where it arises. Preserve material limitations, requested reviews, required disclosures and evidence of unsuccessful attempts that affect the result.
 
 Scope the affirmative claim through the actual study design. Write "in simulation", "in separately evaluated local-response tests", "for the measured sizes", or the relevant model assumptions when supported by the materials. Distinguish concept-defining or inference-limiting conditions (which belong in the main prose beside the claim, such as system size, fixed readout dimension, or architectural parity in a baseline comparison) from exhaustive reproducibility ledgers (such as lists of random seeds, hyperparameter search grids, dataset cleaning anomalies, or batch acquisition timestamps, which belong in an appendix or summary table rather than clogging the main narrative). A component test should remain a component test, without a second sentence announcing the absence of a complete-system demonstration. If an existing claim exceeds the evidence, narrow that claim itself. Omitting an undone operation must never turn it into a completed operation.
 
@@ -116,15 +116,29 @@ Preserve the assumption and concrete counterexample; do not strengthen “need n
 
 ### 9. Name the completed evaluation and remove the deployment inventory
 
-Before: "Independent local-response tests give a low mean target-wise error for arrays with up to 16 sites. The selected channels have not been deployed jointly, so the results do not yet constitute a validated array-calibration protocol. Cross-platform transfer remains unresolved. Future work should measure the joint-deployment cost."
+Synthetic input. Independent local-response tests at 4, 8 and 16 sites give mean absolute errors of 0.012, 0.015 and 0.018 in the excitation probability.
 
-After: "Independent local-response tests give a low mean target-wise error for arrays with up to 16 sites."
+Before: "Our carefully designed tests establish low errors across a comprehensive range of sizes. The scope of this assessment reflects the use of separate channels. Joint deployment and cross-platform transfer require further study."
 
-"Independent local-response tests" identifies the completed evaluation. Retain that design and the tested sizes, then omit the undone deployment, unresolved extension, and future task. Do not rewrite the result as a complete-array calibration or an experimentally demonstrated deployment.
+After: "In independent tests of the local responses, the mean absolute error in the excitation probability rose from 0.012 at four sites to 0.018 at sixteen sites."
+
+The sentence reports the trend and the design. The full series can appear in a table. If the text needs all three values, include them. If the figures already show them, the meaningful comparison may suffice. Never supply missing measurements to make a sentence sound precise.
+
+### 10. Follow a changing inference through several sections
+
+Consider a synthetic paper on two coupled modes. The model starts with one excitation in the left mode and allows transfer between modes and loss to the environment. The environment supplies no excitations. The Results end with a reminder about the model, the next explanation mentions other possible environments and the Discussion calls for wider validation. These sentences use different words and can all be true. Together they keep turning the reader away from the fate of the excitation.
+
+With only the left population measured, keep the actual ambiguity. “Transfer to the right mode and loss to the environment both reduce the population on the left.” If a subsequent comparison resolves both populations, give the new evidence. “The gain on the right accounts for the decrease on the left within the measurement uncertainty.” Only use this sentence when supported. A later experiment in which the total drops needs its own interpretation. A reminder about the general limits of the model supplies none of these distinctions.
 
 ## Final manuscript pass
 
-Read across sections for recurring validation language. Keep a method where it explains access to the phenomenon and the quantitative qualification that limits the interpretation. Consolidate recurring convergence, implementation agreement and tolerance details in the actual supporting section. Rebuild missing transitions and check the [argument without graphics](argument-and-paragraphs.md#revise-a-validation-led-draft).
+Trace a main finding from the first use of its assumptions through the results, discussion and conclusions, wherever they appear. Read the endings of the relevant paragraphs in sequence. Check opening phrases, parenthetical clauses and passages after figures as well. Notice when each explanation is followed by a different reservation. Repetition can be a habit of interrupting the physics even when no phrase recurs.
+
+Temporarily remove the reservations and read with the preceding context intact. Identify the exact inference that would change. Restore the condition, measured uncertainty or competing prediction at the point of that change. If the conclusion would otherwise be too strong, narrow the claim itself. If the same conditions still apply, use them without announcing them again. Reintroduce a premise when it changes, when a new use requires explanation or when an abstract, caption or theorem must stand alone. Leave real failures and null results visible.
+
+Check assessments of quality the same way. If a modifier supplies no scientific information, let the evidence speak. If it hides an actual comparison, design decision or dependence, state that relationship. Keep established terms such as “robust regression” and descriptions of what a device was designed to measure. No word count or list of suspect expressions decides these cases.
+
+Keep the full reasoning behind the checks available for review. Consolidate routine convergence and implementation details in an actual supporting section as appropriate. Follow the explanation to its consequence or stop when the result is clear. Leave out a general disclaimer summarizing the discarded cautions. Rebuild missing transitions and check the [argument without graphics](argument-and-paragraphs.md#revise-a-validation-led-draft).
 
 Read the ending in context. A sentence such as “This opens a route to universal calibration” can reintroduce an untested generalization without a single negative word. Delete the unsupported claim. In a full conclusion, develop the implication that actually follows from the result. If it also contains a necessary assumption, attach that assumption to the finding. Apply the same check in captions and supporting material. Read an observed null or a counterexample for its scientific meaning and keep it.
 

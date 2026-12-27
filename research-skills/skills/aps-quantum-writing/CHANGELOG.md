@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.1 (2026-12-27)
+
+- Follow each finding across the manuscript to catch repeated caveats even when different explanations end with different reservations. Preserve changes in assumptions, consequential uncertainties and genuine negative results.
+- Replace empty assessments with the comparison or design rationale they obscure. Preserve technical terms and faithful translations. Add multi-section revision examples and regression cases.
+
 ## 2.2.0 (2026-12-27)
 
 - Require independent numerical reproduction before releasing paper code and complete, separate Lean verification for formal derivations and conclusions. Cover the main paper and its supporting material.

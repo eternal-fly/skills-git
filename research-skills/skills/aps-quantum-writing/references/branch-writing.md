@@ -62,7 +62,7 @@ Where a transition is unclear, ask which observation or unresolved issue connect
 
 A paragraph may introduce a definition, develop a proof, compare systems or explain a result. A parameter sweep can establish a dependence. Causal language needs a discriminating intervention, control or derivation. A negative result, counterexample or boundary of applicability may be central.
 
-Remove repeated qualifications already established locally. Keep necessary approximations, finite-size conditions, and the fitted nature of results next to those results. For concrete editing actions and examples, see [direct scientific prose](prl-direct-prose.md). When prose sounds templated, awkwardly translated, inflated, or excessively compressed, consult [natural scientific prose and original prompts](natural-prose.md) as needed; preserve language that is already natural.
+Use the conditions readers already know. Identify a fit, a finite system or an approximation where that distinction affects the inference. An explanation can end with the physical consequence. If the next sentence introduces a possible complication, keep it when it helps distinguish the mechanisms or changes the result's interpretation. See [direct scientific prose](prl-direct-prose.md) and, for issues of wording, [natural scientific prose](natural-prose.md).
 
 ### Core equations and numerical detail
 
@@ -119,6 +119,8 @@ Show what the finding changes for future understanding, measurement, design or c
 Read the last paragraph with the system and result removed. If it could close an unrelated paper, replace the generic promise with the specific consequence and the problem it raises. Keep [lists of unfinished tasks](prl-direct-prose.md) out of the manuscript. [Seven journal readings and a worked example](writing-examples.md) illustrate the distinction.
 
 ### Check the complete paper
+
+After sections have been assembled, [follow each result through the whole argument](prl-direct-prose.md#final-manuscript-pass). Review how the evidence changes between its first appearance and the conclusion. An ambiguity that a later control resolves belongs with the original observation. A qualification that still affects the answer belongs with that answer. Keep the review itself out of the paper.
 
 Count the prose paragraphs in the Introduction and Conclusions and reread their sequence. Headings, displays, captions, list items and forced line breaks do not count as prose paragraphs. A run-in heading belongs to the paragraph it opens. Repair a missing step with substance before delivery. Preserve the author's [heading style](microtypography.md#headings-for-a-complete-manuscript). Do not print drafting labels or paragraph counts in the paper. For proofreading, a limited edit or faithful translation, retain the requested scope and flag a larger structural issue separately if useful.
 

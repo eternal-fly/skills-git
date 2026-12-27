@@ -37,10 +37,10 @@ Preserve a useful argument in its original order. For a difficult passage, consi
 | Function of the passage | Revision |
 |---|---|
 | Defines the model, controlled approximation, initial state, measurement, symmetry, accessible sector or observable | Keep enough to reconstruct the inference. Place prerequisites before use and collect implementation detail in Methods or support. |
-| Reveals a phenomenon, discriminates between mechanisms or exposes a boundary | Anchor the paragraph in the physical contrast. Include the decisive evidence and why it changes the interpretation. Name what the calculation holds fixed. |
+| Reveals a phenomenon, discriminates between mechanisms or exposes a boundary | Anchor the paragraph in the physical contrast. Include the decisive evidence and why it changes the interpretation. Identify a fixed parameter when readers first need it, and mark changes to it. |
 | Establishes adequacy without changing the answer | A referenced supporting section usually suits the numerical history. A single local pointer can replace repeated assurances. |
 | Contains both a check and an important physical conclusion | Keep the effect, uncertainty or boundary in the main text. Detailed refinement records can move to a supporting section with an accurate reference. |
-| Merely praises rigor, robustness, generality or agreement | Delete the praise. If it conceals a real comparison, write the comparison and state its actual implication. |
+| Assesses the merit of the work | Read the claim without the assessment. Keep a technical distinction or a supported comparison. When the evidence already conveys the point, continue with its implication or stop there. |
 
 **Rebuild a missing connection.** Ask why this comparison, derivation or observation changes the discussion. The answer may be an unresolved feature of the preceding result, an alternative interpretation or a complementary measurement. [Develop evidence](mechanism-evidence.md) within scope when a necessary link is missing. Preserve uncertainty that the study leaves open.
 
