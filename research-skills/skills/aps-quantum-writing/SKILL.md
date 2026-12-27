@@ -1,8 +1,8 @@
 ---
 name: aps-quantum-writing
-description: Use for physics and quantum research manuscripts, scientific reports and figures, from revealing physical phenomena and explaining mechanisms to writing, visual design, final-size review and APS submission formats. Covers condensed matter, quantum simulation, information, error correction and machine learning.
+description: Use for physics and quantum research manuscripts, scientific reports and figures, from physical mechanisms to writing, visual design, final-size review and APS submission formats. Also use for paper code release, independent numerical reproduction and Lean formal verification. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
@@ -32,6 +32,10 @@ Give [every abstract](references/abstract-narrative.md) a concrete scientific te
 - **PLANNING** — [Organize the study](references/branch-planning.md) around the supported finding. Preserve [novelty and centrality](references/conceptual-unity.md). Compare the closest work under matched assumptions. When considering whether to split a paper or remove a result, count what the reader would lose in understanding.
 - **WRITING** — [Develop the argument](references/branch-writing.md). Explain what changes, why the evidence matters and what remains uncertain. Follow [author preferences](references/prose-conventions.md). Keep substantive limitations and negative results beside the finding. [Routine checks](references/physical-study.md) usually fit in supporting material.
 - **FIGURES** — [Bring the physics into view](references/branch-figures.md). Follow the scientific comparison through data generation, visual selection and the final rendered proof. In machine learning work, favor explanatory comparisons of behavior, performance or training. Give routine checks a supporting role unless they carry the finding.
+
+## Paper code release and Lean verification
+
+For a paper's research artifacts, follow the [release and verification guide](references/paper-release.md). Before releasing numerical code, independently recompute every numerical result, data figure and table in the paper and all supporting material. Package verified work in `code/`. For Lean, separately verify every formal derivation and conclusion in those same documents and package the proofs in `lean/`. Neither check can stand in for the other. Name the parent directory after the paper. Its `README.md` gives the arXiv and journal links when available and separate instructions for each part. Ordinary drafting and figure edits do not trigger a release.
 
 ## Scope and accuracy
 

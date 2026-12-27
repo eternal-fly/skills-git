@@ -22,6 +22,17 @@ Finish with a conceptual-unity assessment and a concrete revision priority.
 
 A good result is a readable argument with traceable evidence, not a list of every theorem available. Complementary measurements or independent theoretical bounds may belong together even without a direct theorem-to-theorem dependency.
 
+## Paper repository
+
+For a code release, Lean audit or both, supply the exact paper revision, supporting material and corresponding sources or inputs. Use the [verification guide](../references/paper-release.md) and [README template](../assets/paper-release/README.template.md).
+
+```text
+Prepare this paper's companion repository locally. Independently reproduce
+the numerical results in the paper and supplement, and verify the formal
+arguments in Lean. Report coverage and discrepancies separately. Package
+only verified work, keeping the code and proofs independently runnable.
+```
+
 ## Theory and proof exposition
 
 ```text

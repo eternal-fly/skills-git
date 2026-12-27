@@ -4,7 +4,7 @@
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 2.1.0 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 2.2.0 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -13,6 +13,8 @@ The [1.3.1 release report](docs/RELEASE-1.3.1.md) covers four-sided data frames 
 Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP-2026-10-28.md) and the stronger [direct scientific prose rule](references/prl-direct-prose.md). The [1.2.1 package refresh record](docs/RELEASE-REFRESH-1.2.1-2026-10-28.md) remains available as dated release history.
 
 ## Start here
+
+For a paper's companion repository, [recompute numerical results and verify Lean proofs independently](references/paper-release.md). The [README template](assets/paper-release/README.template.md) describes the paper, publication links and how to reproduce each part.
 
 For research writing, use the author's [Introduction and Conclusions structure](references/branch-writing.md#introduction). The opening develops the field, then the question and the answer over at least five paragraphs. The closing section uses at least three paragraphs to interpret the result, connect the contributions and develop the next scientific question. See the [seven journal readings and worked example](references/writing-examples.md). Draft for clarity before checking submission length.
 
@@ -34,7 +36,7 @@ Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence 
 
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. For 2.1.0, use the complete skill folder from this package or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
+1. For 2.2.0, use the complete skill folder from this package or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 

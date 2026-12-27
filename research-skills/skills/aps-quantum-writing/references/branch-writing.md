@@ -74,6 +74,8 @@ For example, if two lines appear to split, compare their separation with the res
 
 ### Results and reproducibility
 
+For a paper's [numerical code release or Lean proof package](paper-release.md), verify the main and supporting material separately for each deliverable. Keep the two records outside the manuscript.
+
 Ask what the reader needs to judge the result. Routine accuracy and reliability records usually fit a referenced appendix or supplement. Keep the relevant evidence in the body whenever the check changes the conclusion or the behavior being tested is itself the question.
 
 - **Main text.** Give the effect or relevant bound, units, comparator, domain, and the uncertainty or variation needed to interpret it. Identify the independent unit and effective counts where they matter. Keep consequential selection, stopping, exclusions, missing runs, failed budgets, counterexamples and instability visible. State whether the comparison was paired or tested on new data when that changes its meaning. A thousand shots on one device state are not a thousand independent devices.

@@ -1,5 +1,7 @@
 # User guide
 
+For paper code releases or a Lean formalization, use the [separate numerical and formal checks](references/paper-release.md) and [paper README template](assets/paper-release/README.template.md). These checks apply to the paper and its supporting material when preparing the corresponding artifacts.
+
 Use the material selectively. Start from the current work and skip irrelevant steps. For full research writing, use the author's [Introduction](references/branch-writing.md#introduction) and [Conclusions](references/branch-writing.md#conclusion) structure. Examples and editorial suggestions leave room for the science. The optional [review commands](references/physics-tools.md#optional-review-of-evidence) accept short records. Use `--strict` only for a detailed record check.
 
 Before drafting a paper, [list all recommended figures and tables by section](references/branch-planning.md#choose-figures-and-tables-by-section) and ask the author to choose. Honor prior choices and delegation. This conversation is separate from the optional technical records.

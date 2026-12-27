@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0 (2026-12-27)
+
+- Require independent numerical reproduction before releasing paper code and complete, separate Lean verification for formal derivations and conclusions. Cover the main paper and its supporting material.
+- Group verified artifacts under the paper title, with separate `code/` and `lean/` directories and a root README template for publication links and replay instructions.
+
 ## 2.1.0 (2026-12-26)
 
 - Require a literature-led Introduction of at least five paragraphs and a Conclusions section of at least three paragraphs. Develop the implications and a concrete research question from the result.

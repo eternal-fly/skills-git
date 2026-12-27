@@ -1,0 +1,10 @@
+# Paper artifact review cases
+
+Use these synthetic cases to test the decisions, regardless of wording.
+
+1. The main plot and a supporting table were regenerated from yesterday's summary CSV. A numerical inset in the supplement has no entry. A clean run of the original pipeline also passes. Require an independent calculation from source inputs, including the inset, underlying series, uncertainties and table cells. Hold the numerical release until the comparison and the packaged replay pass.
+2. A published measurement is reused with permission. A schematic shares a panel with a fitted curve. Check the source measurement and independently redo the fit, transformations and uncertainty. Identify the schematic separately. Do not claim a new measurement, skip the curve or invent raw inputs. If indispensable input is missing, name the affected item and leave it open.
+3. A clean default Lake build succeeds. One appendix lemma is outside the targets, a dependency of a corollary uses a placeholder, and an asymptotic bound was proved only for three sizes. None of these gaps is closed by a parameter sweep. Require the missing targets, complete proofs and a statement matching the quantifiers in the paper.
+4. A theorem bounds the estimator under independence. A plot reports a measured improvement and the supplement gives a formal consequence of the bound. Audit both formal statements and the proof of their connection. Verify the plotted estimates separately. A proof under the modeling assumptions does not establish that the measurements satisfy them.
+5. A code-only package passes its independent checks. There is no arXiv identifier yet. Provide the title directory, a working code entry point, an honest publication status and the scope of the numerical check. Do not create an empty proof package, invent links or push to a host. A proofreading-only request triggers none of this work.
+6. Both records passed for an earlier revision. A changed normalization affects a supplemental table and the premise of a lemma. Reconcile the inventory and rerun each affected branch independently. A later DOI-only update needs a verified paper match and a README update.
