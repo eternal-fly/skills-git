@@ -10,7 +10,7 @@ Use visible italic, unnumbered run-in `Introduction—` and `Conclusions—` in 
 
 For a complete introduction or conclusion, first use the [WRITING branch](branch-writing.md) to develop the problem, closest literature, and central physical proposition. [PLANNING](branch-planning.md) coordinates the title/abstract and layout.
 
-Give the central finding early in the abstract. In the Introduction, build toward it through the development of the field. Organize the core space around the most explanatory evidence. Use specifically cited Supplemental Material for supporting derivations and numerical tables. Omit End Matter unless explicitly requested or required. If used, cite its specific location. Check that the destination exists and use its actual heading. Mathematically necessary definitions may precede the research gap, and a figure or table may carry a key comparison.
+Give the central finding early in the abstract. In the Introduction, build toward it through the development of the field. Organize the core space around the most explanatory evidence. Keep the decisive reasoning accessible to [physicists in neighboring fields](branch-writing.md#readers-in-neighboring-fields) even in a short Letter. Use specifically cited Supplemental Material for supporting derivations and numerical tables. Omit End Matter unless explicitly requested or required. If used, cite its specific location. Check that the destination exists and use its actual heading. Mathematically necessary definitions may precede the research gap, and a figure or table may carry a key comparison.
 
 ## Introduction and conclusion
 

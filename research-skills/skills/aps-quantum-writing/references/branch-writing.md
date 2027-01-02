@@ -70,6 +70,14 @@ A paragraph may introduce a definition, develop a proof, compare systems or expl
 
 Use the conditions readers already know. Identify a fit, a finite system or an approximation where that distinction affects the inference. An explanation can end with the physical consequence. If the next sentence introduces a possible complication, keep it when it helps distinguish the mechanisms or changes the result's interpretation. See [direct scientific prose](prl-direct-prose.md) and, for issues of wording, [natural scientific prose](natural-prose.md).
 
+### Readers in neighboring fields
+
+**The main text must give a researcher in a neighboring field both a way to follow the argument and a reason to care.** Assume the scientific background that the fields share. At each central result, a reader of the English article, including its figures and equations, must be able to explain what is being compared or established, why the decisive evidence or argument supports it, under what conditions it holds and what it changes. The reader should be able to see the point of pursuing the problem before working through specialist detail. A clear Introduction cannot compensate for an opaque body.
+
+Let the interest come from the physics. An unexpected contrast, a limitation of the familiar explanation or a prediction that distinguishes alternatives can make the stakes clear. Identify the physical meaning of an unfamiliar quantity where it becomes necessary. Explain how an assumption enables a mathematical step or how a formula predicts an observable change when a specialist might take that link for granted. Use only as much explanation as the gap warrants. A reader need not reproduce an auxiliary derivation to understand the central inference.
+
+Reject a passage if its significance depends on unexplained specialist shorthand, an unsupported claim of importance or a decisive step found only in the supplement. Reject a more fluent revision if it changes the physics, drops a premise or exception, weakens a required argument, changes a quantifier or the direction of an implication, obscures uncertainty or relaxes any other hard requirement. Retain the last accurate formulation and clarify the point of difficulty locally. Keep the precision, evidence and rigor of the original result.
+
 ### Core equations and numerical detail
 
 Make the physical purpose of each core equation clear at its introduction. Keep the core equations that define the physics, expose the mechanism, establish a claim or connect a prediction to the observable. Explain the term, limit or competition responsible for the change. If the data establish a pattern but leave its cause open, explain what the comparison can distinguish.
@@ -160,7 +168,7 @@ For the abstract, Introduction and Conclusions, compare the revised English with
 
 In the abstract, Introduction and Conclusions, the opening of every paragraph after the first must take up a concept or question from the preceding close. Reject runs of three or more very short, disconnected parallel sentences. Fewer than 12 English words per sentence is a warning sign. Vary sentence length with the reasoning. An English mean of 16–24 words is a guide to rhythm, never a pass by itself or an individual sentence quota.
 
-**The English manuscript governs acceptance.** A reader of the English alone must be able to follow the field context, physical contrast, assumptions and evidence through to each conclusion. Judge the logic, physical intuition, transitions and rhythm directly in English. A fluent translation cannot supply a missing step or excuse a disjointed argument.
+**The English manuscript governs acceptance.** A reader of the English alone must be able to follow the field context, physical contrast, assumptions and evidence through to each conclusion. Judge the logic, physical intuition, transitions and rhythm directly in English. Apply the [standard for readers in neighboring fields](#readers-in-neighboring-fields) throughout the main text. A fluent translation cannot supply a missing step or excuse a disjointed argument.
 
 The Chinese version is for the author's reading. Translate the abstract, Introduction and Conclusions sentence by sentence into Chinese, preserving the connections the English actually makes. Supply no missing premise, connective or causal link in translation. If a passage reads awkwardly in Chinese, check the English source. Correct a translation problem in Chinese alone. If the English itself has a gap, repair the English and synchronize the translation. Check the revised argument in English. This requires no additional deliverable for a limited edit.
 

@@ -32,6 +32,8 @@ A caption, a list of plotted values and an unexplained lemma leave the central i
 
 Matching exponents for a value-oracle lower bound and a gradient-oracle upper bound do not establish tightness. Compare access, quantifiers, resources, accuracy and the common regime. A change in training loss alone does not establish transfer. A syndrome statistic alone does not establish logical success.
 
+In a spin-echo paper, “The ratio isolates the static width” can leave a neighboring physicist wondering why two signals suffice. In the [worked model](../references/writing-examples.md#the-relation-that-belongs-in-the-body), the same memoryless attenuation multiplies both signals at equal times. It therefore cancels in their ratio, while the static offsets attenuate only the free signal. A reader can now see why two identical free decays can conceal different recoverable fractions. A simpler claim that an echo removes all noise would change the physics and must be rejected.
+
 ## What a figure adds
 
 A ranking of six values and a cloud used only to report a mean can both be replaced by a sentence or a small table. Jitter, connecting lines and relocation to an appendix leave the defect intact. Individual coordinates may be indispensable when they resolve a split in joint support between mechanisms with identical marginals and a clearer representation would erase it. Preserve real measurement symbols and uncertainties on a meaningful response curve.
