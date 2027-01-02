@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.2 (2027-01-02)
+
+- Protect the physical question, central contrast and findings overview during cuts. Define the author's prose targets for the Introduction and Conclusions separately from journal limits.
+- Assess logic and flow in English. Supply a full A4 single-column Chinese translation with each complete English manuscript version.
+- Keep quantitative predictions, decisive controls and failure boundaries near the claim. Put repeated estimates, routine robustness checks and auxiliary proofs in a specifically cited appendix or supplement. Prefer separate Supplemental Material for PRL Letters.
+- Apply the existing figure credit and disclosure rules to stand-alone APS figures. Add synthetic editorial regression cases.
+
 ## 2.2.1 (2026-12-27)
 
 - Follow each finding across the manuscript to catch repeated caveats even when different explanations end with different reservations. Preserve changes in assumptions, consequential uncertainties and genuine negative results.

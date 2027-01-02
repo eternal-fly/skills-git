@@ -2,7 +2,7 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from physical mechanisms to writing, visual design, final-size review and APS submission formats. Also use for paper code release, independent numerical reproduction and Lean formal verification. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.2.1"
+  version: "2.2.2"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
@@ -27,6 +27,12 @@ Apply the author's [section structure](references/branch-writing.md#introduction
 
 Give [every abstract](references/abstract-narrative.md) a concrete scientific tension, a concise account of the work and its contribution, and a reason it matters. Allow modest overruns in early drafts. Keep length checks separate from writing. Explain the physics through the core equations. Collect numerical detail and auxiliary derivations in a linked appendix. In [supporting material](references/prose-conventions.md#citations-in-supporting-material), use numbered citations at the claim. Keep journal names, volume and issue strings and raw identifiers out of the prose. Verify the reference list.
 
+**[Protect the abstract, Introduction and Conclusions](references/branch-writing.md#protect-the-abstract-introduction-and-conclusions).** Preserve the field context, physical contrast and overview. Check the Introduction (17%–25%) and Conclusions (8%–12%) against the final core prose. For a body overrun, move supporting detail first, tighten the technical middle next and trim only wording at the ends as a last resort. Judge the reasoning, physical clarity and flow in the English manuscript itself. Deliver a complete, separate A4 single-column literal Chinese translation for the author to read with every full English manuscript version.
+
+**Explain the physical comparison.** Give the comparison that decides the claim. If an equation already relates two sets of estimates, retain only the set needed to interpret that comparison. When the model predicts how the observable differs between cases, keep that quantitative prediction. Explain the physical origin of the pattern or why competing mechanisms remain indistinguishable. Put repeated values, routine robustness analyses, secondary formulas and nonessential proof steps in a [specifically cited appendix or appropriate supplement](references/branch-writing.md#core-equations-and-numerical-detail). Keep consequential sensitivity beside the claim.
+
+**PRL Letters.** Omit End Matter by default. Keep the core argument self-contained and cite the relevant section of the separate Supplemental Material for supporting detail. Use End Matter only when the author explicitly requests it or the journal or editor requires it. Preserve existing material outside the scope of a local edit.
+
 **[Read the assembled paper across sections](references/prl-direct-prose.md#final-manuscript-pass).** Follow each major finding from its premises to the conclusion. Read paragraph endings together for a habit of qualifying every explanation, even in affirmative sentences with different wording. Carry established conditions forward. Keep a qualification where removing it in context would change the inference. Let a mechanism lead to its consequence or end the explanation there. Replace praise with the specific comparison or design choice that matters. Judge by scientific function, preserving technical terms, real uncertainty and the conditions needed by independent readers. Respect limited edits and faithful translations.
 
 ## Follow the task
@@ -34,6 +40,8 @@ Give [every abstract](references/abstract-narrative.md) a concrete scientific te
 - **PLANNING** — [Organize the study](references/branch-planning.md) around the supported finding. Preserve [novelty and centrality](references/conceptual-unity.md). Compare the closest work under matched assumptions. When considering whether to split a paper or remove a result, count what the reader would lose in understanding.
 - **WRITING** — [Develop the argument](references/branch-writing.md). Explain what changes, why the evidence matters and what remains uncertain. Follow [author preferences](references/prose-conventions.md). Keep substantive limitations and negative results beside the finding. [Routine checks](references/physical-study.md) usually fit in supporting material.
 - **FIGURES** — [Bring the physics into view](references/branch-figures.md). Follow the scientific comparison through data generation, visual selection and the final rendered proof. In machine learning work, favor explanatory comparisons of behavior, performance or training. Give routine checks a supporting role unless they carry the finding.
+
+For an APS figure delivered on its own, the caption still follows the [journal rules for credits and disclosure](references/aps-format.md#submission-compliance-and-ai-tool-use). Identify actual AI assistance with figure generation and its role when applicable. Respect the author’s specified scope and any explicit deferral.
 
 ## Paper code release and Lean verification
 

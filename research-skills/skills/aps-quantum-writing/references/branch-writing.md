@@ -68,7 +68,11 @@ Use the conditions readers already know. Identify a fit, a finite system or an a
 
 Keep the core equations that define the physics, expose the mechanism, establish a claim or connect a prediction to the observable. Explain the term, limit or competition responsible for the change. If the data establish a pattern but leave its cause open, explain what the comparison can distinguish.
 
-Collect long numerical series, full parameter grids, intermediate algebra, secondary formulas and routine convergence records by result in a **cited appendix**. Use the appropriate journal equivalent such as PRL End Matter when an ordinary appendix is unavailable. Reserve separate Supplemental Material for suitable supporting content. A new method or proof still needs its essential argument in the paper.
+Collect long numerical series, full parameter grids, intermediate algebra, secondary formulas and routine convergence records by result in a **cited appendix**. For a PRL Letter, omit End Matter by default. Keep all reasoning essential to the result in the core article and put nonessential technical detail in specifically cited Supplemental Material. Use End Matter only if the author explicitly requests it or the journal or editor requires it. An available page allowance alone does not justify using it. Reserve separate Supplemental Material for suitable supporting content. A new method or proof still needs its essential argument in the paper.
+
+Keep a number in the main text when it sets a physical scale, distinguishes predictions, quantifies an effect or changes how confidently the reader can interpret it. For curves shown together, explain where and by how much they differ and what accounts for the difference, as far as the evidence allows. A compact relation for the difference can explain the entire pattern. Distinguish predictions from observations. Where an identity or a unit conversion relates two sets of estimates, state the relation and keep the form the reader needs. If removing the other set changes no physical inference or uncertainty, move it to the cited supporting material. Keep both when the comparison between them is itself decisive. Use no numerical quota.
+
+The reader must be able to follow the inference from the physical assumptions and the essential step of a proof to the observable, including any material uncertainty. Keep the assumptions and exceptions that decide whether the result applies. Put the remaining proof, equivalent estimates, repeated substitutions and routine robustness results together by claim in an appendix or suitable Supplemental Material. In supporting material, align values with the cases, units and conditions they describe. A caption or a main-text table should not become a list of displaced checks. Cite the actual section, equation, table or figure where the result is used. If robustness is the question, the surviving range, failure condition or counterexample is a main result.
 
 For example, if two lines appear to split, compare their separation with the resolving power of the measurement. Give the physical relation, decisive comparison and uncertainty where that distinction is made. Put the fits, calibration formulas and scan table in the appendix. If changing the fitting window reverses the conclusion, report that sensitivity beside the result.
 
@@ -127,6 +131,40 @@ Count the prose paragraphs in the Introduction and Conclusions and reread their 
 After completing and checking a full manuscript, provide a separate concise substantive assessment following [conceptual unity](conceptual-unity.md). Do not turn that assessment into authorial self-defense inside the paper. First repair structural problems that can be fixed with existing or newly established evidence within scope, then deliver the judgment.
 
 **Alignment check:** The title's object and relationship, the abstract's main result, the introduction's unresolved question, the main text's key evidence, and the conclusion's central claim should form one argument. The conclusion must not increase causality, extrapolation range, or priority beyond the evidence.
+
+## Protect the abstract, introduction and conclusions
+
+Apply these author requirements to original drafting and substantive revision, including Letters. Apply only the relevant parts to a stand-alone section. Stay within the requested scope of a local edit, proofreading job or faithful translation.
+
+### What the reader must understand
+
+**Abstract.** A reader should understand the field problem and the specific question, the criterion or result under its essential assumptions, the physical mechanism or intuition, the new phenomenon or general prediction and a concrete way to test or use it. State what was established, how and why it matters. Identify each quantity, system and indispensable condition when the claim first appears. Keep the decisive quantitative or qualitative result. Connect the ideas in one continuous argument, in the order the journal requires. For an unresolved mechanism, explain what the observation can distinguish. Never invent an application, generality or experiment.
+
+**Introduction.** Preserve the broad opening and the clearest physical contrast, including any decisive scale. Connect the field's common problem to the foundational work, the physical system and the assumptions that make it relevant. Let each advance in theory, experiment or measurement explain the need for the next. By the time the central question appears, a reader should see which two expectations conflict and why the nearest work cannot decide between them. Keep a dedicated final overview of the findings, how they were obtained and the route to a test or use. Give the reader something the abstract could not develop.
+
+**Conclusions.** Draw out the physical principle tying the findings together. Show how the evidence could be tested or used in an actual system, with a specific control, readout or comparison. Say what carries over to other systems, under which conditions and which broader question or fundamental test follows. Phrase unmodeled advantages as possibilities. A list of findings or a paraphrase of the abstract is insufficient.
+
+### Length and cuts
+
+In the finished paper, allocate **17%–25%** of the core narrative prose to the Introduction and **8%–12%** to the Conclusions. Treat a shortfall or overrun as a revision issue. Count the prose from the Introduction through the Conclusions, including both. Exclude front matter, headings, captions, figures, tables, displayed formulas, citation keys, notes, acknowledgments, references and supporting material. Use the authoritative English text for a bilingual paper. Check the journal's equivalent word or page count separately. A Letter of roughly 3,500–4,000 equivalent words with 2,700 words of prose might use 500–650 words for the Introduction and 220–320 for the Conclusions. These examples impose no cap. Use the actual denominator and preserve at least five substantive introductory paragraphs and three concluding paragraphs. If the total is unavailable, judge coverage within scope and leave the percentage unverified. Restore missing reasoning instead of adding filler.
+
+If the body is too long, cut in this order. Stop once it fits.
+
+1. Move secondary derivations, auxiliary proofs, special cases, detailed error budgets, control settings and routine convergence or robustness checks to a permitted, specifically cited supporting location. Preserve the decisive argument and any result that changes the inference. Check what still counts toward this journal's limit.
+2. Remove repeated technical explanations and parameter descriptions from the middle sections. Combine related detail, tighten captions without losing their independence and improve figure or table layout at the required print size.
+3. Only after exhausting those options, trim wording in the Introduction and Conclusions without losing content. Protect the field context, physical intuition, strongest comparison, logical transitions and overview. Never break connected prose into a checklist or weaken the abstract to pay for a body overrun.
+
+Recheck the actual counts and the argument after cuts. If a verified hard limit cannot be met without losing a protected element, identify the conflict outside the manuscript. Do not silently waive either constraint or claim compliance.
+
+### Revision and final reading
+
+Keep effective sentences that establish the field and preserve well-developed passages that make a mechanism intuitive. Integrate new evidence, citations and assumptions where they affect the reasoning. Correct overstatement with the smallest accurate change. Preserve the surrounding explanation and rhythm. Correct any factual error in the original.
+
+In each of these sections, the opening of every paragraph after the first must take up a concept or question from the preceding close. Reject runs of three or more very short, disconnected parallel sentences. Fewer than 12 English words per sentence is a warning sign. Vary sentence length with the reasoning. An English mean of 16–24 words is a guide to rhythm, never a pass by itself or an individual sentence quota.
+
+**The English manuscript governs acceptance.** A reader of the English alone must be able to follow the field context, physical contrast, assumptions and evidence through to each conclusion. Judge the logic, physical intuition, transitions and rhythm directly in English. A fluent translation cannot supply a missing step or excuse a disjointed argument.
+
+The Chinese version is for the author's reading. Translate the abstract, Introduction and Conclusions sentence by sentence into Chinese, preserving the connections the English actually makes. Supply no missing premise, connective or causal link in translation. If a passage reads awkwardly in Chinese, check the English source. Correct a translation problem in Chinese alone. If the English itself has a gap, repair the English and synchronize the translation. Check the revised argument in English. This requires no additional deliverable for a limited edit.
 
 ## References: usually 30–40, adjusted to the argument
 
