@@ -6,7 +6,7 @@ The author's requirements appear with the work they govern, from [abstracts](ref
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 2.2.4 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 2.2.5 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -44,7 +44,7 @@ Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence 
 
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. For 2.2.4, use the complete skill folder from the [release ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.4) or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
+1. For 2.2.5, use the complete skill folder from the [release ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.5) or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 
@@ -85,6 +85,8 @@ PRL, PRA, PRB, PRX Quantum, Physical Review Applied, Physical Review X, and Phys
 - Journal/type/role-aware heading checks, including PRL run-in dashes, other Letters' periods, independent numbered headings, and special end-matter roles.
 
 ## Figure planning and full-manuscript narrative
+
+The author requires [every annotation to be explained in its own figure caption](references/branch-figures.md#explain-every-annotation-in-the-caption) at first use in the figure. This applies to every panel and inset in the article and Supplemental Material. A legend or an explanation elsewhere cannot fill a gap.
 
 Version 1.2.4 keeps a clean passage intact and checks the **meaning** of a caveat or prospective claim. For a mechanism schematic, organize the circuit, branches and readout around their physical connections. Choose color by what it identifies. [Ten figure palettes](references/schematic-palettes.md) · [Editable two-spin example](assets/schematic-examples/README.md)
 

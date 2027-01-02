@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.5 (2027-01-02)
+
+- Require each figure's own caption to explain every annotation when it first appears in that figure, including panels and insets in both the main article and Supplemental Material.
+- Reject missing, ambiguous or contradictory explanations even when the text, legend or another caption supplies the meaning. Group identical uses within a caption and explain each change of meaning where it occurs.
+- Align the schematic, writing and final layout guidance with this requirement. Expand the synthetic captions and their generator to illustrate the mappings in the rendered figures.
+
 ## 2.2.4 (2027-01-02)
 
 - Return binding editorial requirements to the sections where authors plan, write, revise and illustrate the paper. Distinguish them from adjustable procedures and optional examples.

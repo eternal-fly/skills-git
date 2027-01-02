@@ -2,7 +2,7 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from physical mechanisms to writing, visual design, final-size review and APS submission formats. Also use for paper code release, independent numerical reproduction and Lean formal verification. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.2.4"
+  version: "2.2.5"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
@@ -24,6 +24,8 @@ Omit scatter plots by default, including dense clouds, strips and jitter. [Use i
 **For single-column figures**, [check both edges in the typeset paper](references/paper-composition.md#fit-a-single-column). Bring the visible artwork close to both text margins. Align stacked plot frames exactly and keep them thin. Allow small shifts in y-axis titles, but keep every title clear of the tick numbers in all panels and figures printed at the same width.
 
 Move a key outside only if no readable internal arrangement preserves the evidence and labels at final size. Keep each physical object's color and mark identity across figures. Compare the rendered artwork with the data and any supplied [visual reference](references/scheme-design.md). A technically clean export cannot overrule a rejected visual match.
+
+**[Figure captions](references/branch-figures.md#explain-every-annotation-in-the-caption).** In the main article and Supplemental Material, each figure's own caption must explain every annotation the first time it appears in that figure, including insets. Definitions in the text, legend or another caption cannot replace this explanation. Reject any omission or ambiguity.
 
 **Before drafting a paper**, default to [letting the author choose by section](references/branch-planning.md#choose-figures-and-tables-by-section). Present all recommended figures and tables with their proposed locations, ask which to use in each section and wait for the answer before writing manuscript prose. Honor choices already made or delegated.
 

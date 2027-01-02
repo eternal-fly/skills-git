@@ -44,7 +44,7 @@ Inspect the finished figures at insertion size, looking for ambiguities at cross
 
 ## Check the sequence against actual pages
 
-Compare the physical information conveyed by each candidate before comparing page layouts. After pruning, renumber panels, reflow the remaining artwork and verify captions, text references and table references. Keep an accepted composite together when it relates the phenomenon to its control. For changes of width begin with independently readable comparisons. Uniformity alone does not justify dismantling a useful figure.
+Compare the physical information conveyed by each candidate before comparing page layouts. After pruning, renumber panels, reflow the remaining artwork and verify captions, text references and table references. Keep [every annotation and its explanation](branch-figures.md#explain-every-annotation-in-the-caption) together when a panel moves, including moves to Supplemental Material. Keep an accepted composite together when it relates the phenomenon to its control. For changes of width begin with independently readable comparisons. Uniformity alone does not justify dismantling a useful figure.
 
 Check all figure thumbnails in reading order, then the real placements with captions. For a run of three or more wide floats or the same grid serving different tasks, compare the simplest figure at column width, keeping the same printed text and scientific limits. Also check whether the most coupled figure benefits from adjoining panels. Earlier user choices take priority. Retain a repeated layout when it makes a comparison easier. Avoid quotas.
 

@@ -6,9 +6,9 @@ This is a file-based agent skill, not a desktop executable or a Python package. 
 
 ### A. Current release or source
 
-For the [v2.2.4 release](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.4), download `aps-quantum-writing-2.2.4.zip` and `SHA256SUMS`. Verify the ZIP against that file, then extract it. Check the second `SHA256SUMS` inside the skill directory against its contents. Keep the enclosing `aps-quantum-writing` directory with `SKILL.md` directly inside it.
+For the [v2.2.5 release](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.5), download `aps-quantum-writing-2.2.5.zip` and `SHA256SUMS`. Verify the ZIP against that file, then extract it. Check the second `SHA256SUMS` inside the skill directory against its contents. Keep the enclosing `aps-quantum-writing` directory with `SKILL.md` directly inside it.
 
-For 2.2.4, use the supplied skill directory or open the [source folder](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) in a matching checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
+For 2.2.5, use the supplied skill directory or open the [source folder](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) in a matching checkout as described in section D. Check `VERSION` and verify the files against `SHA256SUMS` from inside that folder, for example with `sha256sum -c SHA256SUMS` on Linux. Continue with section B or C.
 
 For the historical 1.4 package only, follow these steps.
 

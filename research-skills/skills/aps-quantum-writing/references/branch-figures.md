@@ -63,9 +63,19 @@ Read the [working profile and width example](paper-composition.md) before new da
 
 Keep a frameless key inside unless no legible internal arrangement preserves all evidence and labels at final print size.
 
-For a comparison using different lines or symbols, first try a [frameless key inside the relevant plot](paper-composition.md#put-the-key-where-the-reader-compares-the-data). Use the actual line and marker samples. A legend identifies the traces. A nearby number can identify a feature. The caption explains the conditions. Keep whichever elements help the reader. Preserve a weak feature even if it makes a preferred legend location unusable.
+For a comparison using different lines or symbols, first try a [frameless key inside the relevant plot](paper-composition.md#put-the-key-where-the-reader-compares-the-data). Use the actual line and marker samples. Use the key to identify traces at a glance and nearby labels to locate features. Explain the markings and conditions in the caption even when they appear in the key. Preserve a weak feature even if it makes a preferred legend location unusable.
+
+## Explain every annotation in the caption
+
+**Hard author requirement.** For every figure in the main article, appendices and Supplemental Material, explain each annotation in that figure’s own caption at its first appearance in the figure. Treat each figure independently. Include every panel, inset and schematic. A definition in the prose, an equation, the artwork, a legend or another caption cannot take the place of the explanation in this caption.
+
+Say what each mark denotes. Identify the panels and inset views, the quantities on the axes and color scales, their units and normalization, and the meaning of symbols, subscripts, superscripts, abbreviations and labeled values. Map colors, line styles, point shapes, arrows, connectors, contours, reference lines, boundaries, shaded regions and other marks to the objects, processes or conditions they represent. Give the statistical meaning of error bars and bands. If a meaning is unknown, resolve it from the source or flag it to the author. Never guess.
+
+Explain a shared convention once per caption and state which panels it covers. If the same mark takes on a different meaning in another panel or inset, explain that use separately. Describe the mapping concisely without enumerating data points. For instance, “The white dashed line in (a) marks zero detuning. In (b) the orange dashed curve gives the uncoupled response.” A reference to the legend alone leaves both meanings unspecified.
 
 ## Check the finished figure
+
+Read the final figure and its own caption in isolation. Every annotation in the rendered panels and insets must have an unambiguous explanation in that caption, and each explanation must match the mark actually shown. Reject the pair if even one meaning is missing, ambiguous or wrong. Reconcile the caption with the final artwork after relabeling, moving panels or shortening the text. A successful layout check cannot establish this correspondence.
 
 Inspect the rendered figure at its actual insertion size. Correct clipping, overlaps, illegible type, confusing labels or hierarchy, bad margins and obscured information, including insets, error bars, scales and legends. Preserve each physical object's color, line style and markers across panels and figures, including the supplement. Encode additional variables separately and explain the mapping. If the revision loses a useful structure or distinction, recover the last sound design and integrate the necessary correction. A rejected visual match remains open until addressed.
 

@@ -60,7 +60,7 @@ For example, a two-mode diagram may show only two defined modes, drives, exchang
 
 ## Meaning of the connections
 
-Make the meaning of connections clear in the drawing or caption. The following distinctions often matter.
+Make each connection clear in the drawing. In the [corresponding caption](branch-figures.md#explain-every-annotation-in-the-caption), explain every label, symbol, arrow and line convention, including what its direction means. The following distinctions often matter.
 
 - External drive: source → driven object, labeled with actual frequency/amplitude or other relevant quantities.
 - Coherent coupling: exchange between degrees of freedom, labeled with its coupling parameter; bidirectionality, phase, or nonreciprocity must match the equations.

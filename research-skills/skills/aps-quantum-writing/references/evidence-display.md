@@ -50,7 +50,7 @@ For violins, keep independent raw observations and state unit, n, kernel, bandwi
 - Give the key feature visual prominence. A trace and residual can share an axis, or a cut can sit beside the corresponding map. Match limits where comparison needs them. A shared colorbar requires identical units and normalization. Preserve legible units, signs and detail. Add another cue if hue alone is ambiguous.
 - Choose the layout at the actual insertion size. A coupled circuit, aligned maps or broad dispersion can benefit from the full width. See [whole-figure decisions](whole-figures.md).
 - Review the inserted page at its physical size, in grayscale and with a color-vision check where relevant. Check all corners, colorbar ticks, negative signs, superscripts, tiny markers, comparison guides, margins, caption references and the accessibility of insets. Confirm that a reader can recover the answer without zooming. Use the [measurement guide](figure-style.md) for the numerical checks. Record what was actually inspected.
-- Caption the observed relationship, system and conditions, then decode panels, units, marker/line semantics, independent sample size and uncertainty where applicable. Put the inference and remaining alternative in the text. Avoid repeating every value in three places.
+- Caption the observed relationship, system and conditions, then [explain all annotations](branch-figures.md#explain-every-annotation-in-the-caption), including panels, units, markers and lines. Give the independent sample size and uncertainty where applicable. Put the inference and remaining alternative in the text. Avoid repeating every value in three places.
 
 ## Structured placement
 

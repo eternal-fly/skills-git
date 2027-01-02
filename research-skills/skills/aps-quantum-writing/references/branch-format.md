@@ -49,19 +49,34 @@ REVTeX's `figure` and `figure*` environments are floats. Two-column figures in p
 \begin{figure}[tb]
 \centering
 \includegraphics[width=\columnwidth]{assets/mechanism-examples/pole_trajectory.pdf}
-\caption{State the scientific comparison, quantities, conditions, and data identity.}
+\caption{Poles of two resonant modes as their coupling $g$ increases from
+0 to 0.6 in a synthetic linear model. For each eigenvalue $\lambda$ of the
+amplitude generator, $-\mathrm{Im}\,\lambda$ gives the pole frequency
+and $-\mathrm{Re}\,\lambda$ the amplitude decay rate. Both axes and $g$
+use the energy decay rate $\kappa_a$ of mode $a$ as the unit.
+The blue and orange branches start at the slower and faster decay rates,
+respectively. Gray circles, green squares and pink triangles mark $g=0$,
+$0.1$ and $0.25$, respectively. The black cross marks the exceptional
+point (EP) at $g_{\mathrm{EP}}=0.23$.}
 \label{fig:poles}
 \end{figure}
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{assets/mechanism-examples/response_map.pdf}
-\caption{Explain the dominant map and supporting cuts without repeating the entire results section.}
+\caption{Driven response of two coupled modes in a synthetic linear model.
+The energy decay rate $\kappa_a$ of mode $a$ sets the unit of frequency
+and coupling $g$. (a) Squared amplitude $|a|^2$ under unit drive at $g=0.1$.
+The drive frequency $\omega$ and the bare detuning $\Delta$ of mode $a$
+are measured relative to mode $b$. The logarithmic color scale runs from
+0.01 (dark blue) to 4 (yellow). The dashed white line selects $\Delta=0$.
+(b) The solid blue curve shows this cut. The dashed orange curve shows the
+uncoupled response at $g=0$ with the same bare decay rates.}
 \label{fig:response}
 \end{figure*}
 ```
 
 ## Captions and final checks
 
-A caption can start with the comparison or subject and supply the definitions, units and conditions a reader needs. Readers should be able to distinguish data, theory, and schematic content, and to understand normalization, uncertainties, and controls. The interpretation must not exceed the evidence in the main text. Supply detail without unnecessarily repeating the results section.
+Each caption must [explain every annotation at first use](branch-figures.md#explain-every-annotation-in-the-caption) in its own figure, including all panels and insets. Check the main article and Supplemental Material separately against the final rendered figures. A missing, ambiguous or mismatched explanation blocks acceptance. A caption can open with the comparison or subject. Supply the definitions, units and conditions a reader needs. Readers should be able to distinguish data, theory, and schematic content, and to understand normalization, uncertainties, and controls. The interpretation must not exceed the evidence in the main text. Supply detail without unnecessarily repeating the results section.
 
 After compiling the full source, check that the technical abstract appears once, in full, ending with the same complete sentence as the approved text. In REVTeX the abstract environment comes before the single front-matter `\maketitle`. Inspect the first and last main-text headings, float placement, first citations, axis labels, captions, and the boundary between main text and supplementary material. Verify [paragraph roles and counts](branch-writing.md#check-the-complete-paper) and [citations in supporting material](prose-conventions.md#citations-in-supporting-material). Correct missing text, duplicate headings and numbering or placement errors and recompile.

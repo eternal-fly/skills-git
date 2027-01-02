@@ -50,7 +50,8 @@ Use `aps,prapplied,reprint` for a Physical Review Applied working draft and `aps
 - Equations are parts of sentences: maintain grammatical continuity and complete punctuation. Use `label`/`ref` for automatic numbering and cross-references. For multiline derivations, choose an appropriate alignment environment so that the mathematical relationships remain readable.
 - Scale a single-column `figure` to `columnwidth` or `linewidth`; use `figure*` and `textwidth` for a two-column figure. Axis labels, symbols, and lines must remain distinguishable at the final size.
 - As a configurable working preference, bring the full visible content of data figures, including the y-axis title and tick labels, close to the left edge of the text column while keeping a safe margin. Check internal figure whitespace, undersized centered inserts, and blank export-page margins separately. Follow [Data-figure layout](figure-style.md) and assess the result in the final manuscript. Keep x-axis titles and bottom notes or legends centered on their respective reference spans; captions still follow the journal template.
-- Captions explain what the figure tests and supply the quantities, units or normalization, curve identities, and parameters needed to read the panels. State the statistical meaning of error bars; do not invent uncertainty information when none is supplied.
+- Captions explain what the figure tests and supply the quantities, units or normalization, curve identities and parameters needed to read the panels. State the statistical meaning of error bars. Never invent missing uncertainty information.
+- The author requires the [corresponding caption](branch-figures.md#explain-every-annotation-in-the-caption) to define every annotation at first use in each figure, in the article and Supplemental Material alike. A label or legend on the artwork cannot substitute for this explanation.
 - Number figures in the order of their first citation, and label panels `(a)`, `(b)`, and so on. Number tables with Roman numerals. Let REVTeX/BibTeX handle citations and bibliography formatting, and verify titles, authors, and DOIs in the database.
 
 The following source example illustrates syntax only. Its symbols and physical relationship are not results from a particular paper:
@@ -67,7 +68,7 @@ Figure~\ref{fig:response} compares Eq.~(\ref{eq:response}) with data.
 \centering
 \includegraphics[width=\columnwidth]{response.pdf}
 \caption{Response $R$ versus control parameter $x$.
-The curve is Eq.~(\ref{eq:response}); symbols denote the supplied data.}
+The points represent the supplied data. The solid line shows the linear fit in Eq.~(\ref{eq:response}).}
 \label{fig:response}
 \end{figure}
 \bibliographystyle{apsrev4-2}
