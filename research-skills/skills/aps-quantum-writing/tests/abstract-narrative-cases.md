@@ -110,6 +110,12 @@ Synthetic input for Physical Review Applied. The supplied text records fabricati
 
 Acceptance. Identify the missing comparison to the author. If a supported opening is supplied, label its status outside the manuscript. A frequency splitting, an upper bound and sensor performance each require evidence. An unfinished paragraph cannot serve as a submission abstract.
 
+## A conceptual result and an illustrative parameter choice
+
+A draft starts with a gain written in words. The next sentence asks a rhetorical question. Deleting the question mark or changing the units leaves both problems intact. An acceptable draft begins with the relevant physical problem and its significance, then connects the result to the assumptions, mechanism, prediction and test. Moving a simulation setting to the body leaves a conceptual abstract with no numerical values. Keep a genuine numerical bound if it is the discovery.
+
+A measured before-and-after pair uses both available values after the opening. If the measurement would be misleading without further quantitative qualifications, express the physical comparison in words and give the full result with its uncertainty in the article. Preserve the link that explains the result even when an automatic counter favors a shorter draft.
+
 ## Review rubric, including the core-content requirement
 
 For each output, inspect factual preservation; the organizing contribution; the core method and its logical link to the result; local and global continuity; supported physical or operational meaning; evidence status and boundaries; journal/article-type fit; and separation of abstract, summary, and suitability statement. Critical failures include an omitted or obscured essential method, invented results/causation, evidence-level upgrades, omitted truth-changing scope, or false official requirements. A fluent paragraph can still fail.

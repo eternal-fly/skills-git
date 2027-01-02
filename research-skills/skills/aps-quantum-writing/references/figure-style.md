@@ -49,7 +49,7 @@ Default canvas heights are illustrative choices. A double-column figure does not
 
 ## Data frames and legend placement
 
-[Requirements 25–30](author-requirements.md#figures) govern the choices in this profile. An external key is permitted only when every legible internal arrangement would obscure evidence or labels at print size. The marker settings above apply to scatter plots only under the [strict exception](data-figures.md#when-to-show-individual-points).
+An external key is permitted only when every legible internal arrangement would obscure evidence or labels at print size. The marker settings above apply to scatter plots only under the [strict exception](data-figures.md#when-to-show-individual-points).
 
 Keep all four thin sides for rectangular data plots, including quantitative insets. A shared axis can keep its frame and lose repeated numbers. Let a diagram or lattice keep its actual geometry.
 

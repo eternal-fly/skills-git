@@ -4,7 +4,7 @@ For current requirements read the [2026-12-16 journal check](paper-studies/offic
 
 ## Abstract focus
 
-For a Letter, give a general physics reader the physical question, the decisive idea or test, and what it established in the stated regime. Open the abstract with the [physical motivation](author-requirements.md#abstract) in a statement without numerical values. Give the finding early. Preserve separate observables when they answer distinct questions, such as efficiency for weak optical pulses and fidelity for encoded qubits. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
+For a Letter, give a general physics reader the physical question, the decisive idea or test, and what it established in the stated regime. Open the abstract with the [physical motivation](abstract-narrative.md#purpose-and-precedence) in a statement without numerical values. Give the finding early. Preserve separate observables when they answer distinct questions, such as efficiency for weak optical pulses and fidelity for encoded qubits. Use the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper).
 
 Use visible italic, unnumbered run-in `Introduction—` and `Conclusions—` in a complete PRL Letter. Join each heading directly to upright body text. The same form applies to descriptive main divisions. Keep the separate `Note added.—` exception and the specific rules for acknowledgments, data availability and End Matter. See the [journal heading table](microtypography.md#headings-for-a-complete-manuscript).
 
@@ -14,7 +14,7 @@ Give the central finding early in the abstract. In the Introduction, build towar
 
 ## Introduction and conclusion
 
-Develop one physical contrast across the [Introduction](branch-writing.md#introduction). For a short Letter, keep each step of the history focused on what the next experiment or argument inherited. When the system is controllable, make clear which knob could distinguish the competing accounts. State the answer and the logic of the test before the body.
+Open the [Introduction](branch-writing.md#introduction) with the background in the field that motivates this particular Letter. A short format still requires a clear progression from that background through the physical phenomenon and its contrast to the system and then the model. Retain an approved opening when the science is unchanged. Develop this contrast across the Introduction. For a short Letter, keep each step of the history focused on what the next experiment or argument inherited. When the system is controllable, make clear which knob could distinguish the competing accounts. State the answer and the logic of the test before the body.
 
 Give the central physical finding in the first sentence of [Conclusions](branch-writing.md#conclusion) in terms a neighboring physicist can interpret. Explain why varying the control supports that interpretation. End with the next distinction that control could reveal. [PRL passages](../evidence/paragraph-order-review.md#physical-review-letters)
 

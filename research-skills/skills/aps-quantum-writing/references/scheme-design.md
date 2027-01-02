@@ -75,7 +75,7 @@ Check relevant invariants: connectivity and direction; coordinate/handedness con
 
 ## Final artwork checks: visible and explainable relationships
 
-Compare the actual drawing and the supplied target side by side. Match the recognizable structures, hierarchy, spacing, color roles, fill weight and connections. A technical pass cannot overrule a rejected visual match. Revise the artwork and report any outstanding mismatch. [Requirements 27–30](author-requirements.md#figures) apply independently of export success.
+Compare the actual drawing and the supplied target side by side. Match the recognizable structures, hierarchy, spacing, color roles, fill weight and connections. A technical pass cannot overrule a rejected visual match. Revise the artwork and report any outstanding mismatch. Never infer author approval from an export or geometry check. Confirm the [rendered result](branch-figures.md#check-the-finished-figure) at insertion size.
 
 Inspect the finished drawing at its actual insertion size. Trace the critical path or physical relationship and check it against the source. Verify labels, dimensions, operators, state identities and the distinction between observed and inferred quantities. Check any linked numerical panels against their data. Preserve important limitations.
 

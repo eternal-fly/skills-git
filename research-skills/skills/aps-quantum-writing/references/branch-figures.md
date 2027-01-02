@@ -1,6 +1,6 @@
 # FIGURES — What would you like the reader to see?
 
-Figures should show physical information that is difficult to convey clearly and concisely in the main text. Apply [requirements 25–30](author-requirements.md#figures) to each panel. Default to no scatter plots and enforce the [physical information test](data-figures.md#when-to-show-individual-points), even in composite and supporting figures.
+Figures should show physical information that is difficult to convey clearly and concisely in the main text. Default to no scatter plots and enforce the [physical information test](data-figures.md#when-to-show-individual-points), even in composite and supporting figures.
 
 ## Choose by the physical question
 
@@ -66,6 +66,8 @@ Keep a frameless key inside unless no legible internal arrangement preserves all
 For a comparison using different lines or symbols, first try a [frameless key inside the relevant plot](paper-composition.md#put-the-key-where-the-reader-compares-the-data). Use the actual line and marker samples. A legend identifies the traces. A nearby number can identify a feature. The caption explains the conditions. Keep whichever elements help the reader. Preserve a weak feature even if it makes a preferred legend location unusable.
 
 ## Check the finished figure
+
+Inspect the rendered figure at its actual insertion size. Correct clipping, overlaps, illegible type, confusing labels or hierarchy, bad margins and obscured information, including insets, error bars, scales and legends. Preserve each physical object's color, line style and markers across panels and figures, including the supplement. Encode additional variables separately and explain the mapping. If the revision loses a useful structure or distinction, recover the last sound design and integrate the necessary correction. A rejected visual match remains open until addressed.
 
 Read the [figures with the paper](whole-figures.md) at final size. [Compare single-column figures together](paper-composition.md#fit-a-single-column) to check visible margins, title and tick positions, and thin aligned frames. Repeat the [panel decision](#does-this-panel-need-a-figure) using the final neighbors and caption. Compare the result with the sample. What draws the eye first, and is it the effect or comparison that matters here? If detail is hard to follow, try changing the scale, arrangement or emphasis. Keep sources, transformations, relevant uncertainty and limits clear.
 

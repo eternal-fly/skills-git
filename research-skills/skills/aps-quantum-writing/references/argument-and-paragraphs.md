@@ -10,7 +10,7 @@ Check removal twice. Would the preceding work already entail this result under t
 
 ## From the field to the particular problem
 
-Follow the [required Introduction sequence](branch-writing.md#introduction). Establish the physical background in the first sentence and the original work in that paragraph. Use the remaining development paragraphs to explain how each advance made the next comparison meaningful. The table offers possible connections. The present paper enters only after the three or four development paragraphs and the paragraph that states the problem.
+Follow the [required Introduction sequence](branch-writing.md#introduction). Begin in the field that gives this work its motivation. Select the aspect of its background that explains why the phenomenon matters here. Develop the physical contrast, motivate the choice of system and then introduce the model. Cite the original work in the opening paragraph. A device description with a field name attached still fails. Use the remaining development paragraphs to explain how each advance made the next comparison meaningful. The table offers possible connections. The present paper enters only after the three or four development paragraphs and the paragraph that states the problem.
 
 | Study | Development in the literature | Question and answer to develop next |
 |---|---|---|
@@ -26,7 +26,7 @@ Identify the result that made each reference necessary. When several papers exte
 
 A useful diagnostic is to compare the title and abstract with the most informative figure or theorem and the conclusion. Would readers infer the same object, answer, evidence type and domain of validity? Published examples offer no universal ranking of editors' preferences.
 
-Even a short abstract must [begin with the physical problem](author-requirements.md#abstract) in declarative prose without numerical values. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Give a decisive quantitative contrast only within the abstract limit of two essential values. An estimator detail can go when it cannot alter the interpretation. Check [abstract completeness](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) in every version. Reserve formal [length checks](abstract-narrative.md#format-and-source-conflicts) for an explicit limit or submission review. After compression restore any missing independent component of the central result before adding a broad opening sentence.
+Even a short abstract must [begin with the physical problem](abstract-narrative.md#purpose-and-precedence) in declarative prose without numerical values. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Give a decisive quantitative contrast only within the abstract limit of two essential values. An estimator detail can go when it cannot alter the interpretation. Check [abstract completeness](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) in every version. Reserve formal [length checks](abstract-narrative.md#format-and-source-conflicts) for an explicit limit or submission review. After compression, restore any lost part of the central finding and its physical motivation.
 
 ## Revise a validation-led draft
 
@@ -54,7 +54,7 @@ Preserve a useful argument in its original order. For a difficult passage, consi
 
 ## Results and transitions
 
-Enforce [comparability and task-level evidence](author-requirements.md#physical-explanation-and-evidence). A matched asymptotic exponent alone cannot establish tightness. A surrogate metric alone cannot establish transfer or logical performance.
+Enforce [comparability and task-level evidence](branch-writing.md#proofs-and-terminology-explain-in-the-order-readers-can-understand). A matched asymptotic exponent alone cannot establish tightness. A surrogate metric alone cannot establish transfer or logical performance.
 
 If adjoining paragraphs seem unrelated, look for a shared object or an implicit inference. A short private note can help diagnose a difficult transition. Reorder or separate claims when their relationship is unclear. Missing support calls for evidence or a narrower conclusion.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.4 (2027-01-02)
+
+- Return binding editorial requirements to the sections where authors plan, write, revise and illustrate the paper. Distinguish them from adjustable procedures and optional examples.
+- Start the Introduction with the background in the field that explains the motivation for this particular study. Develop the phenomenon before narrowing to the system and its model. Preserve an approved opening and the physical contrast when the underlying science is unchanged.
+- Keep abstract composition independent of submission counts. Preserve the physical answer in the first sentence of Conclusions and the scientific purpose of each figure.
+- Update the worked example and place revision cases alongside related examples. Check access to the relevant guidance without prescribing a numbered list.
+
 ## 2.2.3 (2027-01-02)
 
 - Separate binding author requirements from adjustable procedures and optional forms. Preserve explicit constraints when revising the skill.

@@ -1,12 +1,12 @@
 # APS Quantum Writing
 
-[Author requirements](references/author-requirements.md) govern acceptance of the relevant text and figures. These are editorial choices distinct from publisher policy. Procedures may be shortened and examples replaced while all applicable constraints remain intact. See the [synthetic regression cases](tests/author-requirements-cases.md).
+The author's requirements appear with the work they govern, from [abstracts](references/abstract-narrative.md) and [manuscript sections](references/branch-writing.md) to [figure selection and design](references/branch-figures.md). They are binding editorial choices, distinct from publisher policy. Procedures can be shortened and examples replaced without weakening a requirement. See the [abstract examples](tests/abstract-narrative-cases.md) and [scientific editing cases](tests/results-placement-cases.md).
 
 **One scientific question. A coherent paper. Figures that explain the science.**
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 2.2.3 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 2.2.4 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -16,7 +16,7 @@ Version 1.2.2 includes the [short-format wording refinement](docs/PROSE-FOLLOWUP
 
 ## Start here
 
-[Protect the physical argument](references/branch-writing.md#protect-the-abstract-introduction-and-conclusions) when a paper runs long. The author's targets for the Introduction (17%–25%) and Conclusions (8%–12%) refer to core prose. Check the journal's length limit separately. Evaluate the English manuscript on its own and supply a separate A4 single-column Chinese reading copy with each complete version.
+[Protect the physical argument](references/branch-writing.md#length-and-cuts) when a paper runs long. The author's targets for the Introduction (17%–25%) and Conclusions (8%–12%) refer to core prose. Check the journal's length limit separately. Evaluate the English manuscript on its own and supply a separate A4 single-column Chinese reading copy with each complete version.
 
 [Keep the decisive comparison](references/branch-writing.md#core-equations-and-numerical-detail) and explain its physical origin. Cite a specific appendix or supplement for repeated estimates, routine robustness checks and secondary proofs. For PRL Letters the default is separate Supplemental Material. Use End Matter only on explicit author request or when required by the journal or editor.
 
@@ -24,7 +24,7 @@ When revising a complete paper, [read the argument across sections](references/p
 
 For a paper's companion repository, [recompute numerical results and verify Lean proofs independently](references/paper-release.md). The [README template](assets/paper-release/README.template.md) describes the paper, publication links and how to reproduce each part.
 
-For research writing, use the author's [Introduction and Conclusions structure](references/branch-writing.md#introduction). The opening develops the field, then the question and the answer over at least five paragraphs. The closing section uses at least three paragraphs to interpret the result, connect the contributions and develop the next scientific question. See the [seven journal readings and worked example](references/writing-examples.md). Draft for clarity before checking submission length.
+For research writing, use the author's [Introduction and Conclusions structure](references/branch-writing.md#introduction). The Introduction takes at least five paragraphs. Its first sentence establishes the background in the field that motivates this work. Move from that background to the phenomenon, the system and the model. Develop the unresolved issue before the overview of findings. The closing section uses at least three paragraphs to interpret the result, connect the contributions and develop the next scientific question. See the [seven journal readings and worked example](references/writing-examples.md). Draft for clarity before checking submission length.
 
 For a new research plot, first decide [what would reveal the physics](references/branch-figures.md#choose-by-the-physical-question). [Trace quantities back through their reductions](references/resolved-data.md). [Compute missing observations and scans](references/mechanism-evidence.md#develop-the-evidence-the-argument-needs) for the question. [Make the deciding observation visible](references/branch-figures.md#make-the-deciding-observation-visible). [Check each main panel against a short textual or tabular alternative](references/branch-figures.md#does-this-panel-need-a-figure). Use the [paper profile and composition guide](references/branch-figures.md#compose-the-comparison) to arrange the resulting comparison. The [single-column example](references/paper-composition.md#fit-a-single-column) shows how to fit both text edges while keeping titles clear of tick numbers. See [CITATION.cff](CITATION.cff) for citation details.
 
@@ -44,7 +44,7 @@ Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence 
 
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. For 2.2.3, use the complete skill folder from the [release ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.3) or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
+1. For 2.2.4, use the complete skill folder from the [release ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.4) or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 

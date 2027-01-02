@@ -17,3 +17,23 @@ Use these synthetic cases to check a revision against the evidence. The expected
 13. A guarantee holds for |x| < 0.50. The set point has a bounded error of 0.08 in either direction. A paper about robustness must give the strict set-point boundary |x| < 0.42 and the reason equality fails. Only the routine numerical checks belong in the appendix.
 14. A Letter has 2,700 words of core prose, including 540 words of Introduction and 270 of Conclusions. Check the 20% and 10% shares separately from the journal length. Protect the broad opening, the physical contrast, the findings overview and the experimental test. Move nonessential proofs and trim repeated technical detail before touching these passages.
 15. A translation adds an equal-efficiency assumption to repair an inference from counts to branching ratios. Check the English assumptions against the evidence. Correct a gap in the English and synchronize the Chinese reading copy. If the English already accounts for unequal efficiencies, fix the translation alone. Deliver a complete A4 single-column Chinese copy with each complete English draft. A local edit does not authorize a full rewrite.
+
+## Opening a revised paper
+
+A paper develops a way to tell two causes of decay apart. The revised opening reads “In magnetic resonance, a receiver coil detects the voltage induced by precessing spins.” It names a field, yet it explains only how the chosen instrument works. An opening about an isolated decay curve has the same defect. A claim that every branch of magnetic resonance faces this problem adds an unsupported generalization.
+
+The [worked Introduction](../references/writing-examples.md#introduction) establishes why magnetic resonance uses collective signals to infer coherence. The equal decays and unequal recoveries make the physical ambiguity tangible. The apparatus and model now have a reason to enter. If the author approves that opening and later corrects a proof, preserve the opening and physical comparison. A revision that meets all length targets but drops the comparison still fails.
+
+The last introductory paragraph must say what the authors found, under which conditions, how and with what possible test. The first calculation should help establish a stated finding. An opening sentence of Conclusions that gives only the preparation conditions or one part of a criterion still fails. Put the physical answer there, then connect it to a test and explain what extends beyond this case.
+
+## Physical interpretation and scope
+
+A caption, a list of plotted values and an unexplained lemma leave the central inference to the reader. Explain the observed trend, the term that accounts for it and the obstruction the lemma resolves. Keep a sign reversal or an observed failure beside the inference. Give an exact pointer to the routine derivation and checks and verify that they are there.
+
+Matching exponents for a value-oracle lower bound and a gradient-oracle upper bound do not establish tightness. Compare access, quantifiers, resources, accuracy and the common regime. A change in training loss alone does not establish transfer. A syndrome statistic alone does not establish logical success.
+
+## What a figure adds
+
+A ranking of six values and a cloud used only to report a mean can both be replaced by a sentence or a small table. Jitter, connecting lines and relocation to an appendix leave the defect intact. Individual coordinates may be indispensable when they resolve a split in joint support between mechanisms with identical marginals and a clearer representation would erase it. Preserve real measurement symbols and uncertainties on a meaningful response curve.
+
+Inspect the printed panel. Prefer a small frameless key inside clear space. An external key is justified only when every legible internal arrangement conceals information, such as a faint uncertainty band. Preserve the same physical identity across panels and distinguish an additional quantity through a separate encoding. If a schematic loses the nesting shown in a reference, correct the structure and hierarchy. Passing a geometry check cannot settle an outstanding objection from the author.

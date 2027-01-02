@@ -28,7 +28,7 @@ A spin ensemble can lose its transverse magnetization at the same rate whether t
 
 ### Introduction
 
-Nuclear magnetic resonance detects the collective precession of nuclear spins through the voltage induced in a receiver coil. Bloch related this signal to the transverse magnetization and described how relaxation modifies its evolution [1]. The decay of the signal thus gives access to the dynamics of a spin ensemble.
+In magnetic resonance, the decay of a collective signal is used to infer how rapidly spins lose phase coherence. Yet two samples with identical decays of transverse magnetization can respond very differently to a reversal of the phase evolution. Spins that precess at different fixed frequencies can recover their alignment, whereas memoryless dephasing leaves a loss of coherence that the reversal cannot undo. In nuclear magnetic resonance, the precessing spins induce a voltage in a receiver coil. Bloch related this signal to the transverse magnetization and described how relaxation modifies its evolution [1].
 
 Spins in a spatially varying field accumulate phase at different rates. Hahn showed that a sequence of radiofrequency pulses can bring the transverse components back into phase and produce an echo [2]. The recovery reveals a part of the decay that is reversible.
 
@@ -50,11 +50,11 @@ The echo decay gives $\gamma$ directly. The logarithm of the ratio $C_{\mathrm e
 
 ### Conclusions
 
-The free decay rate determines the sum of two contributions with different physical meanings. Ensembles with identical free signals can consequently retain different amounts of transverse coherence after refocusing. The echo distinguishes them by measuring the decay that survives the reversal.
+An ideal spin echo separates the reversible spread of precession phases from irreversible dephasing in the model considered here. Both processes contribute to the free decay rate, so ensembles with identical free signals can retain different amounts of transverse coherence after refocusing. Only the memoryless attenuation survives the reversal of the static phases.
 
-The separation relies on comparing signals of the same duration. During free precession the static offsets accumulate phase throughout the interval. In the echo their contributions from the two halves cancel for each spin, while the memoryless attenuation is the same in both sequences. Taking the ratio therefore removes that attenuation before estimating the frequency spread.
+To measure the two contributions, one can prepare the same transverse magnetization and record the free signal and the echo after equal intervals. The echo gives the memoryless decay rate directly. Dividing the echo by the free signal cancels their common attenuation and isolates the static frequency spread. Reducing field inhomogeneity can therefore extend free precession even when it leaves the ideal echo unchanged.
 
-This distinction changes how one would try to recover a signal. Reducing field inhomogeneity can extend free precession even when it leaves the ideal echo unchanged. In a sample where the offsets drift during a pulse sequence, the useful question becomes how long the static description holds. Measuring the recovery at different pulse spacings for a fixed total duration could identify the timescale on which field stabilization would help.
+The same separation applies to other ensembles in which a reversal cancels fixed frequency offsets while leaving independent memoryless decay unchanged. If the offsets drift during the sequence, the extent of the recovery depends on their evolution between pulses. Varying the pulse spacing at fixed total duration could then reveal the time scale over which a static description remains adequate.
 
 ### Sources for the historical paragraphs
 

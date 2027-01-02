@@ -120,5 +120,21 @@ $$D[C](z)$$
         for name in ('branch-planning.md', 'branch-writing.md', 'branch-figures.md'):
             self.assertTrue((ROOT / 'references' / name).is_file())
 
+    def test_guidance_is_reachable_in_context(self):
+        entry = (ROOT / 'SKILL.md').read_text(encoding='utf-8')
+        for name, headings in {
+            'branch-planning.md': ('Choose figures and tables by section',),
+            'branch-writing.md': ('Introduction', 'Conclusion', 'Length and cuts'),
+            'abstract-narrative.md': ('Purpose and precedence',),
+            'branch-figures.md': ('Choose by the physical question', 'Does this panel need a figure?',
+                                  'Inspect a sample figure', 'Check the finished figure'),
+        }.items():
+            with self.subTest(name=name):
+                self.assertIn('references/' + name, entry)
+                text = (ROOT / 'references' / name).read_text(encoding='utf-8')
+                for heading in headings:
+                    self.assertIn('## ' + heading, text.splitlines())
+
+
 if __name__ == '__main__':
     unittest.main()

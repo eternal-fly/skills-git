@@ -1,6 +1,6 @@
 # Visual forms and palette collections
 
-[Requirement 26](author-requirements.md#figures) governs the choices below. Default to no scatter plots. Apply the exception below to every point display, regardless of sample size. Never hide failures or imply observations between measured points.
+Default to no scatter plots. Apply the exception below to dense and sparse clouds, jitter, strips and overlays, including in supporting figures. A point display cannot earn its place by restating values, ranks or a simple trend. Preserve exceptions, ties and true coordinates. Never hide failures or imply observations between measured points.
 
 Choose the [evidence](evidence-display.md) from the scientific question. Choose marks, scales, color and layout within those limits. Use real coordinates, sampling units, transformations and normalization. The [color guide](color-and-layout.md), [case comparisons](color-evidence.md), [frame and legend options](figure-style.md#data-frames-and-legend-placement) and [worked plots](worked-plots.md) are optional. The 178 mm gallery pages are teaching sheets.
 

@@ -13,7 +13,7 @@ GitHub's platform permissions remain governed by its terms. A platform fork does
 ## Quality expectations for agreed contributions
 
 - Preserve the three branches and progressive loading of references.
-- Preserve the [author requirements](references/author-requirements.md), their scope, exceptions and rejection conditions across edits. Never reclassify them as suggestions to simplify a workflow. Any substantive change to one requires the author's explicit approval and a corresponding regression case. Review the affected real output before updating the integrity check.
+- Preserve the author's hard requirements in the relevant [writing](references/branch-writing.md), [abstract](references/abstract-narrative.md), [figure](references/branch-figures.md) and journal guidance. Keep their scope, priorities, exceptions and grounds for rejection when shortening a procedure or replacing an example. Changing a hard requirement requires explicit author approval and a corresponding regression case. Review the affected output before updating the integrity check.
 - Tie new writing rules to a demonstrated failure or a reliable source.
 - Separate official requirements, observed article practice, and editorial defaults.
 - Preserve scientific conditions, uncertainty, and source versions.

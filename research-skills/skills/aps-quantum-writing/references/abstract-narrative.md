@@ -6,7 +6,7 @@ Integrated in APS Quantum Writing 1.1.0 from the user-supplied revision-3 supple
 
 ## Purpose and precedence
 
-Apply [requirements 01–07](author-requirements.md#abstract) to every original or revised abstract. Write statements only. Open with the field problem and its stakes, with no numerical values. Introduce the approach and finding early once the problem is clear. Explain what distinguishes the competing interpretations and what the result makes possible. Questions below guide the writer only.
+In every original or revised abstract, state the physical problem motivating the work and its stakes before presenting the result. Use declarative prose throughout. Do not ask a question, even by disguising it with a period. A statement such as “the coupling determines whether the signal recovers” is declarative. Give the first sentence no numerical values, including thresholds, gains and sample settings written out in words. Structural names such as “two-level system” identify the object. The questions below are for the writer only.
 
 The tension comes from what was genuinely difficult to distinguish or achieve. A null result, a bound or a newly resolved mechanism can change a decision. State that change in concrete terms. Remove generic importance claims, lists of techniques and promises of broad impact. Let the science determine the number of sentences. See the [seven journal examples](writing-examples.md) for different ways to make the stakes visible.
 
@@ -16,7 +16,7 @@ The tension comes from what was genuinely difficult to distinguish or achieve. A
 
 ## Required editorial standard: contribution, method, and reasoning together
 
-A substantive abstract should make the **core contribution, core method and core reasoning** intelligible together. Preserve their scientific meaning. Their order, relative emphasis and distribution across sentences depend on the manuscript and any specific journal instructions.
+A substantive abstract must make the **core contribution, core method and core reasoning** intelligible together. Establish the physical background and problem. Explain the result under its essential conditions, the mechanism or physical intuition, the new phenomenon or prediction and a concrete test or use. Identify the object and indispensable conditions when the claim first appears. When the mechanism remains open, say what the evidence distinguishes. A proposed test stays a proposal. Flag any missing support outside the manuscript. Combine these functions naturally within the article type.
 
 The contribution identifies what the paper establishes beyond earlier work. The method is the idea, construction, measurement or argument that makes the result possible. The reasoning explains why it supports the conclusion. A single observation or mathematical relation may convey more than one of these.
 
@@ -45,7 +45,7 @@ Trace each substantive claim to an actual result, equation, figure, or documente
 
 State a concrete physical obstacle or contrast before the result. Introduce a formal construction through the capability the problem demands. Verify any literature gap or priority claim.
 Let the argument determine when to introduce the decisive idea and the evidence that makes it work. Preserve an essential method name where informative. A compressed description should still tell the reader what the method accomplishes and how it bears on the finding.
-Allow at most two numerical values in the entire abstract, only when they express the central contribution. Default to zero in conceptual theory. Keep an illustrative setting or example in the body. Attach each necessary value to its object, regime, comparator and material uncertainty. Never replace a central experimental comparison with empty adjectives.
+Allow at most two numerical values in the entire abstract, only when they express the central contribution. A before-and-after comparison uses both places. Use none in conceptual theory without an essential numerical result. Keep illustrative calculations in the body. A numerical bound may itself be the discovery. Attach each necessary value to its object, regime, comparator and material uncertainty. If the complete comparison cannot fit, state the supported physical distinction in words without obscuring the uncertainty. Never replace a decisive experimental result with empty adjectives.
 A boundary, a prediction labeled as such, or the finding itself can close the argument. When the consequence is clear, extra claims about significance add little.
 
 ## Test continuity at the level of inference
@@ -66,7 +66,7 @@ The profiles illustrate differences in emphasis. Select only the relevant guidan
 
 Bring one decisive conclusion into view. Background should create the actual question or tension, not provide a field survey. Preserve the central method, apparatus principle, or formal construction and explain how it makes that conclusion credible or intelligible; compress routine details instead. Additional findings should refine, explain, test, or delimit the same answer. Necessary technical assumptions remain even in a short abstract.
 
-A resource bound or experimental capability can supply the central physical advance. First establish the field problem that gives the advance meaning.
+A resource bound or experimental capability can supply the central physical advance. First establish the physical problem that gives the advance meaning.
 
 Prefer a concrete conceptual distinction over “novel,” “important,” or “promising.” If a numerical value matters, explain the boundary it crosses or the alternative it excludes. Do not force all motivation into the first sentence or all significance into the last. The inherited decoherence example ends with an additional non-Markovian diagnostic after the central significance has already been established.
 
