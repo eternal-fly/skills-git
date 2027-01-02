@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.3 (2027-01-02)
+
+- Separate binding author requirements from adjustable procedures and optional forms. Preserve explicit constraints when revising the skill.
+- Restore the distinct roles of the abstract, Introduction and Conclusions. Protect the opening, key physical comparison and demonstrated scope during revision.
+- Require physical interpretation of figures, equations and proofs. Keep supporting detail traceable, and check comparable guarantees before claiming tightness or transfer.
+- Preserve the selection criteria for figures and individual panels. A graphic must show physical information that is difficult to convey clearly and briefly in prose.
+- Make legend placement, strict limits on scatter plots and point overlays, visual fidelity and consistent identity across figures conditions of acceptance. Add paired synthetic cases and a regression check for protected requirements.
+
 ## 2.2.2 (2027-01-02)
 
 - Protect the physical question, central contrast and findings overview during cuts. Define the author's prose targets for the Introduction and Conclusions separately from journal limits.

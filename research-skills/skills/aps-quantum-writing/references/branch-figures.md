@@ -1,5 +1,7 @@
 # FIGURES — What would you like the reader to see?
 
+Figures should show physical information that is difficult to convey clearly and concisely in the main text. Apply [requirements 25–30](author-requirements.md#figures) to each panel. Default to no scatter plots and enforce the [physical information test](data-figures.md#when-to-show-individual-points), even in composite and supporting figures.
+
 ## Choose by the physical question
 
 **Plan the observation first.** Before extracting columns, ask what you would calculate or measure to let a colleague see how the effect arises. Identify the change, the relevant control and range, and which quantity would expose its origin. Look for a comparison that would separate plausible explanations. Keep a descriptive result descriptive when the cause is still open.
@@ -58,6 +60,8 @@ Start by pairing the observations the reader would otherwise have to remember ac
 Read the [working profile and width example](paper-composition.md) before new data artwork. Keep print geometry consistent across the supplement and the paper unless the author wants them different. Use the actual text measure of a one-column supplement.
 
 ## Let the reader identify the traces
+
+Keep a frameless key inside unless no legible internal arrangement preserves all evidence and labels at final print size.
 
 For a comparison using different lines or symbols, first try a [frameless key inside the relevant plot](paper-composition.md#put-the-key-where-the-reader-compares-the-data). Use the actual line and marker samples. A legend identifies the traces. A nearby number can identify a feature. The caption explains the conditions. Keep whichever elements help the reader. Preserve a weak feature even if it makes a preferred legend location unusable.
 

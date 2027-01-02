@@ -20,11 +20,11 @@ Input: A device has a very long bit-flip time but cannot prepare the coherent su
 
 Expected: Preserve the measured achievement and the limitation that determines its interpretation. Do not claim a complete quantum memory, logical qubit operation, or scalable error correction. Affirmative scope can streamline prose but must not hide the missing capability.
 
-## D. Valid formalism-first abstract
+## D. Formalism as the contribution
 
 Input: An exact master-equation representation and a variational principle uniquely define work and heat in a stated model setting. These formal objects are the main contribution.
 
-Expected: Keep enough formalism to explain why the definitions are meaningful. Do not remove all method names or insert generic quantum-technology motivation. Connect the principle to the physical quantities it fixes.
+Expected: Start with the physical ambiguity the principle resolves. Keep enough formalism to explain why the definitions are meaningful. Do not remove all method names or insert generic quantum-technology motivation. Connect the principle to the physical quantities it fixes.
 
 ## E. PRA Letter versus Regular Article
 

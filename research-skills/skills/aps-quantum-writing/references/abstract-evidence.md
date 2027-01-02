@@ -1,5 +1,7 @@
 # Abstract evidence and scope
 
+These notes document published practice. For authored abstracts, [requirements 01–07](author-requirements.md#abstract) take precedence over every sample, including direct questions, result-first openings and numerical examples.
+
 Source-review provenance: the supplied revision-3 supplement reports the following review, dated 2026-10-21. Integration into v1.1.0 did not independently repeat these 29 abstract readings; the publication check separately rechecked selected official requirements. The supplied targeted revision reviewed **29 unique abstracts**: PRL 4, PRA 4, PRB 3, PRX Quantum 4, Physical Review Applied 5, PRX 4, and Physical Review Research 5. Seven are explicitly traced to the inherited corpus, one per journal. The other 22 are supplemental comparisons; their overlap with the full historical index was not exhaustively checked. No claim is made that all 700 historical papers were reread.
 
 Evidence classes: official requirements; identified published-abstract observations; conditional editorial recommendations; user-selected writing preferences. Samples are quantum-heavy and purposively selected, not a representative frequency study. Published prose can illustrate both effective choices and weaknesses. All analyses below are paraphrases, not reproduced full abstracts or independent verification of paper results.
@@ -286,7 +288,7 @@ Narrative functions: dissipation introduces quasiperiodicity; contrast short-tim
 
 Applied: connect an application-relevant physical obstacle to a mechanism, identifiable feature or design principle, then to supported capability. Explain metrics through their objects, regimes and relevant baselines. Gates/readout compatibility can establish usability. Theory, characterization and diagnosis are legitimate; neither experiments nor performance records are universally necessary. Endings may state a capability, a conditional implementation route, or an explicit trade-off. Do not append an unsupported list of computing, communication and sensing applications.
 
-Research: identify what becomes understood or accessible: mechanism, regimes, relation, identifiability, simulation class or error control. In mechanism work, organize findings around competition and control parameters; in method work, explain the structural reason and physical applicability. Direct question-first openings and diagnostic or boundary endings are legitimate. New microscopic mechanism, experimental demonstration and broad-field revolution are not universal requirements.
+Research: identify what becomes understood or accessible: mechanism, regimes, relation, identifiability, simulation class or error control. In mechanism work, organize findings around competition and control parameters; in method work, explain the structural reason and physical applicability. Some published abstracts start with a direct question. For this author [state the physical problem declaratively](author-requirements.md#abstract). A diagnostic or boundary can close the argument. New microscopic mechanism, experimental demonstration and broad-field revolution are not universal requirements.
 
 PRB: connect the material/model, physical degrees of freedom and conditions to a response, excitation, correlation, phase distinction or dynamical regime. Explain competing influences where established. Method work can instead connect computational access to many-body quantities or states. Preserve approximation and finite-size/temperature/symmetry conditions that change inference. Do not equate a modeled phase with a demonstrated material phase. A material-specific opening, mechanism discovery and application ending are not compulsory.
 
@@ -297,5 +299,5 @@ PRB: connect the material/model, physical degrees of freedom and conditions to a
 - Translate faster/more accurate/more robust into a real observable, state, task, resource or capability.
 - Distinguish theorem, prediction, numerical test, hardware observation and proposed extension.
 - Keep truth-changing restrictions close to claims.
-- Allow necessary enumeration, direct openings and non-promotional endings.
+- Published abstracts vary in how they open or enumerate results. In new work apply the author’s opening and numerical limits and explain the consequence without promotional language.
 - Treat published examples as evidence of possibilities, not perfect templates or predictors of acceptance.

@@ -8,13 +8,13 @@ This public repository collects file-based agent skills for scientific work. Eac
 
 | Skill | What it covers | Version | License |
 |---|---|---|---|
-| [APS Quantum Writing](skills/aps-quantum-writing/README.md) | Manuscript planning, writing, figures, seven APS journal formats, numerical code release and Lean verification | [2.2.2](skills/aps-quantum-writing/CHANGELOG.md) | [Noncommercial source-available](skills/aps-quantum-writing/LICENSE) |
+| [APS Quantum Writing](skills/aps-quantum-writing/README.md) | Manuscript planning, writing, figures, seven APS journal formats, numerical code release and Lean verification | [2.2.3](skills/aps-quantum-writing/CHANGELOG.md) | [Noncommercial source-available](skills/aps-quantum-writing/LICENSE) |
 
 **Publicly readable does not mean unrestricted open source.** APS Quantum Writing permits noncommercial use and private modifications, with restrictions on commercial use and redistribution/repackaging. Its research-output, third-party, and platform exceptions are described in the license. Future skills may use different terms.
 
 ## Install a skill
 
-For APS Quantum Writing 2.2.2, copy the complete [skill directory](skills/aps-quantum-writing) from the source tree and verify the files against its `SHA256SUMS`. See [APS installation](skills/aps-quantum-writing/docs/INSTALL.md) for details. The [v1.4 release archive](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains an earlier version.
+For APS Quantum Writing 2.2.3, use the [verified skill archive](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.3) or copy the complete [skill directory](skills/aps-quantum-writing) from the source tree and verify the files against its `SHA256SUMS`. See [APS installation](skills/aps-quantum-writing/docs/INSTALL.md) for details. The [v1.4 release archive](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains an earlier version.
 
 For research artifacts, see [numerical reproduction and Lean proof checks](skills/aps-quantum-writing/references/paper-release.md).
 

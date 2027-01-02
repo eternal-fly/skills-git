@@ -1,12 +1,18 @@
 # Visual forms and palette collections
 
-Choose the [evidence](evidence-display.md) from the scientific question. Combine marks, scales, color and layout freely, or develop another representation that better reveals the relationship. Use real coordinates, sampling units, transformations and normalization. The [color guide](color-and-layout.md), [case comparisons](color-evidence.md), [frame and legend options](figure-style.md#data-frames-and-legend-placement) and [worked plots](worked-plots.md) are optional. The 178 mm gallery pages are teaching sheets.
+[Requirement 26](author-requirements.md#figures) governs the choices below. Default to no scatter plots. Apply the exception below to every point display, regardless of sample size. Never hide failures or imply observations between measured points.
+
+Choose the [evidence](evidence-display.md) from the scientific question. Choose marks, scales, color and layout within those limits. Use real coordinates, sampling units, transformations and normalization. The [color guide](color-and-layout.md), [case comparisons](color-evidence.md), [frame and legend options](figure-style.md#data-frames-and-legend-placement) and [worked plots](worked-plots.md) are optional. The 178 mm gallery pages are teaching sheets.
 
 [Choose between a graphic and its compact numerical equivalent](branch-figures.md#does-this-panel-need-a-figure) before using this catalog. The availability of a plotting function is independent of the need for a main panel.
 
 ## When to show individual points
 
-First [identify and obtain the observations](branch-figures.md#choose-by-the-physical-question) that distinguish the physical explanations. Use a scatter when individual pairings, exceptional points or group structure carry the finding. Use a line when its evolution conveys the physical result. If either would reduce the phenomenon to a summary metric, give priority to the observation that explains it. Do not fabricate a field by smoothing scattered values.
+First [identify and obtain the observations](branch-figures.md#choose-by-the-physical-question) needed to distinguish explanations. State the physical conclusion a reader could draw from the point pattern. If a sentence, equation or small table conveys the same physics just as well, omit the plot. A large sample, a correlation coefficient, a few differences, a ranking or an isolated reversal is insufficient. Never use a second axis merely to spread out a list.
+
+A scatter plot is exceptional. Individual locations, pairings or joint structure must carry the central inference, and a more legible faithful display must lose that information. For example, two mechanisms might predict identical marginal distributions and similar averages but different occupied branches in a joint measurement. The branches, resolution and ambiguity must be visible, and the prose must explain what they distinguish. A curve for an actual trajectory may be more informative. A table may preserve a few decisive exceptions exactly.
+
+Keep necessary measured markers and uncertainties on a physically motivated trace. Discrete sites in a lattice diagram represent the system itself. Judge the scientific encoding, regardless of the plotting function or whether points have been joined by a line. Never connect unordered observations, fabricate a smooth field, suppress counterexamples or move an uninformative scatter to the supplement.
 
 | What the reader needs to compare | Suitable display |
 |---|---|
@@ -19,11 +25,11 @@ First [identify and obtain the observations](branch-figures.md#choose-by-the-phy
 
 | Family | Available forms | What the marks encode |
 |---|---|---|
-| Points and intervals | Dot strip, jittered strip, paired marks, point with whiskers | A point retains one observation or estimate. A segment links a known pair. Whisker endpoints carry a defined interval. |
+| Points and intervals | Intervals with defined endpoints. Strips and pairs only under the exception above | A point retains one observation or estimate. A segment links a known pair. Whisker endpoints carry a defined interval. |
 | Bars and proportions | Horizontal or vertical bars, grouped bars, stacked bars | Length from a common zero carries magnitude. Segments in a normalized stack share a stated denominator. |
 | Ordered traces | Line, line with markers, step, trace with ribbon | Position orders the observations. An interruption can mark a gap. The ribbon has a stated calculation or interval. |
 | Distributions | Empirical cumulative steps, histogram, box with points, density outline, violin, ridgeline | A step counts observations, a bin counts or normalizes them and an outline estimates a density. Give sample size, bin edges or bandwidth as applicable. |
-| Joint coordinates | Scatter, small multiples, hexagonal bins, marginal strips | Position carries two values on the same observation. A bin can carry count or density. Margins summarize the same sample. |
+| Joint coordinates | Resolved joint density or small multiples. Scatter only under the exception above | Position carries two values on the same observation. A bin can carry count or density. Margins summarize the same sample. |
 | Cells and fields | Annotated matrix, clustered matrix, continuous field, contours, marked cuts | Cells retain row and column identities or physical coordinates. Masks, shared limits and units identify the scale. A cut uses the recorded coordinates of the displayed array. |
 | Connections | Paired segments, weighted ribbons, labeled nodes and edges | Edges require observed links or a specified model. Varying ribbon width represents a joint weight; separate marginal totals support only the endpoint displays. |
 | Layers and panels | Reference line, labeled window, categorical strip, aligned marginal, inset, shared axes, unequal panel widths | An overlay or adjacent panel can carry an independent quantity. Give each encoding a key and keep shared quantities on comparable axes. |

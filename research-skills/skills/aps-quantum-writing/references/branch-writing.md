@@ -1,5 +1,7 @@
 # WRITING: Develop a Question into a Testable Physical Answer
 
+Apply the binding [author requirements](author-requirements.md) for the requested sections. Planning questions in the guides are for the writer. Use declarative manuscript prose.
+
 Give the [scientific finding or method](physical-study.md) the space it needs. A [comparison](mechanism-evidence.md#what-can-the-reader-decide) may establish a difference, its domain, its cause or some combination. Keep those claims distinct. If the text jumps from a number to its interpretation, [recover the missing physical step](mechanism-evidence.md). Consult [argument and paragraphs](argument-and-paragraphs.md) or [evidence placement](evidence-display.md) where helpful.
 
 For a new paper, [offer the author a choice of figures and tables by section](branch-planning.md#choose-figures-and-tables-by-section) before drafting. Write around the agreed choices, or choose freely if delegated. [Figures](branch-figures.md) covers visual evidence. Follow the requested language, scope and scientific order.
@@ -26,7 +28,7 @@ Before outlining, use [conceptual unity](conceptual-unity.md) to select and prio
 
 ## Abstract: develop the physical answer into a continuous argument
 
-Lead the reader to a consequential contrast. What could not be decided before, what did this work establish, and why does that change the interpretation or a practical capability? Give the key idea and result in concise language. Make their significance clear from the science. Apply this to every abstract, including a stand-alone revision. Treat [length](abstract-narrative.md#format-and-source-conflicts) separately.
+Begin with the physical problem and why it matters. [Abstract requirements 01–07](author-requirements.md#abstract) apply even to a stand-alone edit. No questions. No numerical values in the opening sentence. Use at most two values central to the contribution in the whole abstract, normally none in conceptual theory. A striking illustration cannot replace the physical motivation. Treat [length](abstract-narrative.md#format-and-source-conflicts) separately.
 
 Apply the [final abstract check](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) and the target journal profile, including when tightening a supplied abstract. Preserve the scope of a request limited to proofreading.
 
@@ -44,9 +46,9 @@ Devote the first **three or four** paragraphs entirely to relevant theoretical o
 
 ### Closing the introduction
 
-**Paragraph 4 after three development paragraphs, or paragraph 5 after four**, begins from a concrete difficulty in that progress. Identify what the closest results still cannot distinguish, predict or explain, why that distinction matters and the precise problem the paper takes up. The question can be stated in declarative prose. Verify the comparison before describing a gap in the field.
+**Paragraph 4 after three development paragraphs, or paragraph 5 after four**, begins from a concrete difficulty in that progress. Identify what the closest results still cannot distinguish, predict or explain, why that distinction matters and the precise problem the paper takes up. State the unresolved distinction directly. Avoid a rhetorical question. Explain both physical expectations and preserve their most revealing contrast. Verify the comparison before describing a gap in the field.
 
-**In the next paragraph**, say how this work answers the problem. Name the central finding and what we did to establish it. Explain why the decisive idea works, then briefly trace how the argument unfolds. The overview can complete that paragraph or continue in further paragraphs. Tell the reader what each major step resolves. Give section numbers only when useful. An unanswered question or a list of section titles is an incomplete ending.
+**In the next paragraph**, say how this work answers the problem. Name the central finding and what we did to establish it. Explain why the decisive idea works, then briefly trace how the argument unfolds. Keep a dedicated final overview paragraph with the actual result, scope, method and test or application. Make the purpose of the first argument after it clear. Tell the reader what each major step resolves. Give section numbers only when useful. An unanswered question or a list of section titles is an incomplete ending.
 
 The short route therefore needs at least five paragraphs and the longer route at least six. Use [the examples](writing-examples.md) to see how a change in the observable, model or experimental control can carry this progression. When the literature or result is missing, recover it within scope or flag the precise gap outside the draft. Never supply invented history or an unsupported answer to fill a paragraph.
 
@@ -58,7 +60,7 @@ If the draft follows the computation log, try the [prose revision pass](argument
 
 Organize the body around the relationships that make the result understandable. A construction may need intuition before technical detail. An anomaly may motivate the very comparison that explains it. Independent findings can answer the same question without a causal connection.
 
-Where a transition is unclear, ask which observation or unresolved issue connects the passages. Explain the significance of an equation, table or figure where the inference depends on it. Keep the central idea, decisive conditions and necessary reasoning in the main text.
+At each major transition, make clear what the preceding result establishes and why the next step follows. Explain the significance of an equation, table or figure where the inference depends on it. Keep the central idea, decisive conditions and necessary reasoning in the main text.
 
 A paragraph may introduce a definition, develop a proof, compare systems or explain a result. A parameter sweep can establish a dependence. Causal language needs a discriminating intervention, control or derivation. A negative result, counterexample or boundary of applicability may be central.
 
@@ -66,11 +68,11 @@ Use the conditions readers already know. Identify a fit, a finite system or an a
 
 ### Core equations and numerical detail
 
-Keep the core equations that define the physics, expose the mechanism, establish a claim or connect a prediction to the observable. Explain the term, limit or competition responsible for the change. If the data establish a pattern but leave its cause open, explain what the comparison can distinguish.
+Make the physical purpose of each core equation clear at its introduction. Keep the core equations that define the physics, expose the mechanism, establish a claim or connect a prediction to the observable. Explain the term, limit or competition responsible for the change. If the data establish a pattern but leave its cause open, explain what the comparison can distinguish.
 
 Collect long numerical series, full parameter grids, intermediate algebra, secondary formulas and routine convergence records by result in a **cited appendix**. For a PRL Letter, omit End Matter by default. Keep all reasoning essential to the result in the core article and put nonessential technical detail in specifically cited Supplemental Material. Use End Matter only if the author explicitly requests it or the journal or editor requires it. An available page allowance alone does not justify using it. Reserve separate Supplemental Material for suitable supporting content. A new method or proof still needs its essential argument in the paper.
 
-Keep a number in the main text when it sets a physical scale, distinguishes predictions, quantifies an effect or changes how confidently the reader can interpret it. For curves shown together, explain where and by how much they differ and what accounts for the difference, as far as the evidence allows. A compact relation for the difference can explain the entire pattern. Distinguish predictions from observations. Where an identity or a unit conversion relates two sets of estimates, state the relation and keep the form the reader needs. If removing the other set changes no physical inference or uncertainty, move it to the cited supporting material. Keep both when the comparison between them is itself decisive. Use no numerical quota.
+Keep a number in the main text when it sets a physical scale, distinguishes predictions, quantifies an effect or changes how confidently the reader can interpret it. For curves shown together, explain where and by how much they differ and what accounts for the difference, as far as the evidence allows. A compact relation for the difference can explain the entire pattern. Distinguish predictions from observations. Where an identity or a unit conversion relates two sets of estimates, state the relation and keep the form the reader needs. If removing the other set changes no physical inference or uncertainty, move it to the cited supporting material. Keep both when the comparison between them is itself decisive. In the body, omit every redundant value. The [abstract limit](author-requirements.md#abstract) applies separately.
 
 The reader must be able to follow the inference from the physical assumptions and the essential step of a proof to the observable, including any material uncertainty. Keep the assumptions and exceptions that decide whether the result applies. Put the remaining proof, equivalent estimates, repeated substitutions and routine robustness results together by claim in an appendix or suitable Supplemental Material. In supporting material, align values with the cases, units and conditions they describe. A caption or a main-text table should not become a list of displaced checks. Cite the actual section, equation, table or figure where the result is used. If robustness is the question, the surviving range, failure condition or counterexample is a main result.
 
@@ -92,7 +94,7 @@ Check both directions after moving material. The main result should remain asses
 
 ## Proofs and terminology: explain in the order readers can understand
 
-Let the difficulty of the proof guide the exposition. A simple limit can clarify a construction. A precisely defined result can appear first, with an explicit forward reference to its proof. Check all dependencies and assumptions for circular reasoning. Every use requires an accurate statement and a traceable proof.
+Explain what the proof establishes, where the difficulty lies and how the key idea resolves it. Make the need for each lemma clear at its introduction. A simple limit can clarify a construction. A precisely defined result can appear first, with an explicit forward reference to its proof. Check all dependencies and assumptions for circular reasoning. Every use requires an accurate statement and a traceable proof.
 
 Prefer standard, concrete, readily understandable terminology. When a new mathematical object is necessary, provide a clear definition, notation, and an illustrative example rather than substituting an invented abstract label for explanation. Define symbols before or at first use; keep meanings, units, indices, and quantifiers consistent throughout. Figures and standalone abstracts also need sufficient definitions. Natural, elegant, readable prose comes from clear reasoning and rhythm. Restrained wit may occasionally help understanding, but do not force jokes or sacrifice precision.
 
@@ -110,15 +112,15 @@ State approximation orders, noise models, finite sizes, sampling units, converge
 
 ### Opening the conclusion
 
-**Paragraph 1.** Give the answer to the central question in physical terms. Name the decisive result, how it was established and the condition that changes its meaning. Explain which interpretation of the phenomenon or capability the evidence now supports. Retain a null result, reversal or bound when it is the answer.
+**Paragraph 1.** The first sentence must give the central physical answer. A setup, assumption, intermediate criterion or local example alone fails, even if the answer comes next. Connect the decisive result to its mechanism, evidence and conditions. Retain a null result, reversal or bound when it answers the question.
 
-**Paragraph 2.** Bring the specific contributions together and say what each adds to the answer. For example, explain what a theory predicts, which feature of an experimental design distinguishes it from an alternative and what the data resolve. Keep proposals, predictions and measurements distinct. A theory-only paper can connect a construction to its consequence or a proof to its limiting case. Give an experiment the same specificity about control, readout and interpretation. Use only the kinds of work actually done.
+**Paragraph 2.** Show how the contributions together lead to a specific physical test or application. Name the system, control, readout and what the comparison would establish. A theory paper can derive a testable consequence. Distinguish proposals, predictions and measurements. Do not imply a demonstration the work lacks.
 
 Use additional paragraphs when an independent contribution or a difficult implication needs development. Avoid replaying the abstract, the historical introduction or the order of the figures. An effective synthesis explains a connection the reader can appreciate only after seeing the results.
 
 ### The last paragraph
 
-Show what the finding changes for future understanding, measurement, design or control. Develop a concrete research question or a small set of connected questions that follow from the result. Make their stakes clear. For example, explain which competing predictions a newly accessible measurement could separate, or why a regime where a theory fails could reveal another process. Distinguish a possibility from an achieved capability. Check prior work before calling a question open across the field. Phrase a natural next question as a statement when that reads better.
+Explain which other systems the result can inform and under what conditions. Show what the finding changes for future understanding, measurement, design or control. Develop a concrete research question or a small set of connected questions that follow from the result. Make their stakes clear. For example, explain which competing predictions a newly accessible measurement could separate, or why a regime where a theory fails could reveal another process. Distinguish a possibility from an achieved capability. Check prior work before calling a question open across the field. Phrase a natural next question as a statement when that reads better.
 
 Read the last paragraph with the system and result removed. If it could close an unrelated paper, replace the generic promise with the specific consequence and the problem it raises. Keep [lists of unfinished tasks](prl-direct-prose.md) out of the manuscript. [Seven journal readings and a worked example](writing-examples.md) illustrate the distinction.
 
@@ -134,7 +136,7 @@ After completing and checking a full manuscript, provide a separate concise subs
 
 ## Protect the abstract, introduction and conclusions
 
-Apply these author requirements to original drafting and substantive revision, including Letters. Apply only the relevant parts to a stand-alone section. Stay within the requested scope of a local edit, proofreading job or faithful translation.
+Apply [requirements 01–24](author-requirements.md) to original drafting and substantive revision, including Letters. Apply only the relevant parts to a stand-alone section. Stay within the requested scope of a local edit, proofreading job or faithful translation.
 
 ### What the reader must understand
 
@@ -158,7 +160,7 @@ Recheck the actual counts and the argument after cuts. If a verified hard limit 
 
 ### Revision and final reading
 
-Keep effective sentences that establish the field and preserve well-developed passages that make a mechanism intuitive. Integrate new evidence, citations and assumptions where they affect the reasoning. Correct overstatement with the smallest accurate change. Preserve the surrounding explanation and rhythm. Correct any factual error in the original.
+Keep effective sentences that establish the field and preserve well-developed passages that make a mechanism intuitive. Integrate new evidence, citations and assumptions where they affect the reasoning. Correct overstatement with the smallest accurate change. Preserve the surrounding explanation and rhythm. Correct any factual error in the original. Losing an effective physical comparison, anchor or connection fails acceptance even when the counts pass. Restore the affected sound passage, integrate the correction locally and recheck the English.
 
 In each of these sections, the opening of every paragraph after the first must take up a concept or question from the preceding close. Reject runs of three or more very short, disconnected parallel sentences. Fewer than 12 English words per sentence is a warning sign. Vary sentence length with the reasoning. An English mean of 16–24 words is a guide to rhythm, never a pass by itself or an individual sentence quota.
 

@@ -6,7 +6,7 @@ Integrated in APS Quantum Writing 1.1.0 from the user-supplied revision-3 supple
 
 ## Purpose and precedence
 
-In every technical abstract, give the reader a specific reason to care about the answer. A familiar measurement may admit two interpretations, a prediction may fail in an accessible regime, or an attractive theoretical gain may disappear in the quantity that is actually measured. State the difficulty economically. Bring the work and its strongest supported finding into view early, show which idea or comparison makes the answer credible and make the consequence explicit. A result can lead when the contrast is clear from the result itself.
+Apply [requirements 01–07](author-requirements.md#abstract) to every original or revised abstract. Write statements only. Open with the field problem and its stakes, with no numerical values. Introduce the approach and finding early once the problem is clear. Explain what distinguishes the competing interpretations and what the result makes possible. Questions below guide the writer only.
 
 The tension comes from what was genuinely difficult to distinguish or achieve. A null result, a bound or a newly resolved mechanism can change a decision. State that change in concrete terms. Remove generic importance claims, lists of techniques and promises of broad impact. Let the science determine the number of sentences. See the [seven journal examples](writing-examples.md) for different ways to make the stakes visible.
 
@@ -43,16 +43,16 @@ Trace each substantive claim to an actual result, equation, figure, or documente
 
 ## Compose a story, not labeled slots
 
-Choose an entry point that makes the advance intelligible. A concrete tension can orient the reader. A result can open an abstract when its meaning is already clear. A formal construction may deserve the opening when it defines a new capability. Verify any literature gap or priority claim.
+State a concrete physical obstacle or contrast before the result. Introduce a formal construction through the capability the problem demands. Verify any literature gap or priority claim.
 Let the argument determine when to introduce the decisive idea and the evidence that makes it work. Preserve an essential method name where informative. A compressed description should still tell the reader what the method accomplishes and how it bears on the finding.
-Quantities need the comparisons and conditions that give them meaning. A lifetime refers to a state, a performance advantage depends on a comparator and a scaling law depends on its resource and regime. A conceptual finding may need no numerical value.
+Allow at most two numerical values in the entire abstract, only when they express the central contribution. Default to zero in conceptual theory. Keep an illustrative setting or example in the body. Attach each necessary value to its object, regime, comparator and material uncertainty. Never replace a central experimental comparison with empty adjectives.
 A boundary, a prediction labeled as such, or the finding itself can close the argument. When the consequence is clear, extra claims about significance add little.
 
 ## Test continuity at the level of inference
 
-If the argument feels disconnected, ask how the adjacent statements relate. They might describe a contrast, a qualification or complementary evidence. Independent results can support one conclusion without either causing the other.
+Every adjacent pair must have a discernible logical relation. Carry the scientific object through the argument. Reject a list of “we propose”, “we derive”, “we simulate” and “we discuss” even if joined by transitions. Independent results may offer complementary evidence without a causal link.
 
-An unclear transition may call for restoring a definition, rearranging the discussion or omitting an irrelevant detail.
+Restore missing physical steps or definitions before cutting further. Remove an irrelevant detail or reorder the passage when that repairs the connection.
 
 Check topic continuity: avoid silently changing from conditional fidelity to success probability, from a local correlation to a global entanglement measure, from bit-flip protection to coherent quantum storage, or from asymptotic query complexity to elapsed runtime. Such changes require a real argument, not a transition word.
 
@@ -66,7 +66,7 @@ The profiles illustrate differences in emphasis. Select only the relevant guidan
 
 Bring one decisive conclusion into view. Background should create the actual question or tension, not provide a field survey. Preserve the central method, apparatus principle, or formal construction and explain how it makes that conclusion credible or intelligible; compress routine details instead. Additional findings should refine, explain, test, or delimit the same answer. Necessary technical assumptions remain even in a short abstract.
 
-A resource bound or experimental capability can supply the central physical advance. The result itself may be the best opening when readers can understand why it matters.
+A resource bound or experimental capability can supply the central physical advance. First establish the field problem that gives the advance meaning.
 
 Prefer a concrete conceptual distinction over “novel,” “important,” or “promising.” If a numerical value matters, explain the boundary it crosses or the alternative it excludes. Do not force all motivation into the first sentence or all significance into the last. The inherited decoherence example ends with an additional non-Markovian diagnostic after the central significance has already been established.
 
@@ -78,7 +78,7 @@ Prefer a concrete conceptual distinction over “novel,” “important,” or �
 
 Retain the model and conditions that determine the answer. Link a formal result to quantities such as correlation, coherence, transport, uncertainty, thermodynamic work, or measurement accessibility when that is what the paper studies. Technical precision is useful when it carries meaning, not when it merely names tools.
 
-A formalism whose defining principle fixes physically meaningful quantities may warrant a method-first opening. Background earns space when the finding otherwise lacks context.
+A formalism can be the contribution. Begin with the physical ambiguity and explain how the defining principle resolves it.
 
 For example, the inherited Kerr-dimer abstract connects its driving choice to attainable parameters, its correlation function to temporal resolvability, and compensation to fabrication tolerance. Each technical detail carries a consequence.
 
@@ -170,7 +170,7 @@ Compare the final abstract with the actual results and the evidence for them. If
 
 Can a reader say what was at stake, what the authors actually did, what was learned and which judgment or capability changed? Trace each claim to its source. Keep evidence type, assumptions, units and comparators where they affect meaning. A predicted crossover and a measured gain at one setting require distinct verbs.
 
-Recheck essential results and their scope after shortening or typesetting. For an abstract-only revision, deliver the complete paragraph unless the user requests a narrower edit. If the central outcome is absent from the source, identify that gap outside the manuscript. A narrower supported answer may settle a real part of the question.
+After shortening or typesetting, compare the delivered opening and closing sentences with the approved source. Recheck all essential results, their scope and the connections between them. For an abstract-only revision, deliver the complete paragraph unless the user requests a narrower edit. If the central outcome is absent from the source, identify that gap outside the manuscript. A narrower supported answer may settle a real part of the question.
 
 ## Format and source conflicts
 

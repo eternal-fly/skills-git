@@ -1,10 +1,12 @@
 # APS Quantum Writing
 
+[Author requirements](references/author-requirements.md) govern acceptance of the relevant text and figures. These are editorial choices distinct from publisher policy. Procedures may be shortened and examples replaced while all applicable constraints remain intact. See the [synthetic regression cases](tests/author-requirements-cases.md).
+
 **One scientific question. A coherent paper. Figures that explain the science.**
 
 APS Quantum Writing is an English-language agent skill for planning, writing, and illustrating quantum and related physics research. It keeps the scientific argument, evidence, prose, and final layout connected throughout a manuscript workflow.
 
-**Author** Luofei Wang · **Version** 2.2.2 · **License** [Noncommercial source-available terms](LICENSE)
+**Author** Luofei Wang · **Version** 2.2.3 · **License** [Noncommercial source-available terms](LICENSE)
 
 > This project is source-available, not OSI-approved open-source software. Noncommercial use and private modifications are permitted. Commercial use and public redistribution/repackaging require separate permission, subject to the license's platform and third-party exceptions. Ordinary research outputs are treated separately.
 
@@ -42,7 +44,7 @@ Read the [1.5 guide](references/study-index.md) for 18 paper studies, [evidence 
 
 [Version 1.4](docs/RELEASE-1.4.md) explains which statistics belong beside a claim and where to put the full record. Its figure tools check printed text sizes, margins, panel spacing and overlapping ticks, including the two labels at an origin.
 
-1. For 2.2.2, use the complete skill folder from this package or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
+1. For 2.2.3, use the complete skill folder from the [release ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v2.2.3) or a [source checkout](https://github.com/eternal-fly/skills-git/tree/main/research-skills/skills/aps-quantum-writing) with a matching `VERSION`. The [v1.4 ZIP](https://github.com/eternal-fly/skills-git/releases/tag/v1.4) contains the older version.
 2. Keep the complete `aps-quantum-writing` folder together. Read [installation](docs/INSTALL.md) for project-local, personal, and manual use.
 3. Ask your agent to read [SKILL.md](SKILL.md), then provide the manuscript, derivations/data, intended journal, and article type.
 

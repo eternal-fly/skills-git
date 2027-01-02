@@ -26,7 +26,7 @@ Identify the result that made each reference necessary. When several papers exte
 
 A useful diagnostic is to compare the title and abstract with the most informative figure or theorem and the conclusion. Would readers infer the same object, answer, evidence type and domain of validity? Published examples offer no universal ranking of editors' preferences.
 
-A short abstract may open with a contested physical outcome, a useful capability, or a theorem under exact assumptions. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Keep quantitative contrasts that determine the meaning. An estimator detail can go when it cannot alter the interpretation. Check [abstract completeness](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) in every version. Reserve formal [length checks](abstract-narrative.md#format-and-source-conflicts) for an explicit limit or submission review. After compression restore any missing independent component of the central result before adding a broad opening sentence.
+Even a short abstract must [begin with the physical problem](author-requirements.md#abstract) in declarative prose without numerical values. Include the idea that changes the answer, a decisive result and the consequence at the right scope. Give a decisive quantitative contrast only within the abstract limit of two essential values. An estimator detail can go when it cannot alter the interpretation. Check [abstract completeness](abstract-narrative.md#check-the-delivered-abstract-against-the-paper) in every version. Reserve formal [length checks](abstract-narrative.md#format-and-source-conflicts) for an explicit limit or submission review. After compression restore any missing independent component of the central result before adding a broad opening sentence.
 
 ## Revise a validation-led draft
 
@@ -53,6 +53,8 @@ Preserve a useful argument in its original order. For a difficult passage, consi
 **Independent prose check.** Can a reader explain the problem, result, reasoning and consequence from the text? A quick read of the abstract, headings and ending may reveal a missing link. Apply the same test to reports where useful. A numerical audit, error bound or study of solver breakdown can legitimately have reliability as its object.
 
 ## Results and transitions
+
+Enforce [comparability and task-level evidence](author-requirements.md#physical-explanation-and-evidence). A matched asymptotic exponent alone cannot establish tightness. A surrogate metric alone cannot establish transfer or logical performance.
 
 If adjoining paragraphs seem unrelated, look for a shared object or an implicit inference. A short private note can help diagnose a difficult transition. Reorder or separate claims when their relationship is unclear. Missing support calls for evidence or a narrower conclusion.
 

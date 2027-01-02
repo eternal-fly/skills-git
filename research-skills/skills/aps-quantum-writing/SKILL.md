@@ -2,10 +2,32 @@
 name: aps-quantum-writing
 description: Use for physics and quantum research manuscripts, scientific reports and figures, from physical mechanisms to writing, visual design, final-size review and APS submission formats. Also use for paper code release, independent numerical reproduction and Lean formal verification. Covers condensed matter, quantum simulation, information, error correction and machine learning.
 metadata:
-  version: "2.2.2"
+  version: "2.2.3"
 ---
 
 # APS Quantum Research: Papers, Reports, and Figures
+
+## Hard requirements
+
+Read and apply the relevant [author requirements](references/author-requirements.md) to every requested passage or figure. They are binding, including any specified sequence, format, threshold, exception or rejection condition. Preserve them when simplifying this skill. Only explicit author approval can change one. Examples, historical samples and editorial suggestions cannot override them. If a revision fails, restore the affected sound material, retain valid corrections and recheck it.
+
+### Writing a research paper
+
+**Abstract.** Use statements only. Open with the field problem and its stakes, with no numerical values. Allow at most two values essential to the contribution in the entire abstract, normally none in conceptual theory. Avoid questions throughout the paper.
+
+Apply the author's [section structure](references/branch-writing.md#introduction) to full drafts, substantive rewrites and the corresponding sections, including Letters. **Introduction, at least five paragraphs.** Open with the concrete field background. Spend the first three or four paragraphs on the development from original work to the closest theory or experiment. In paragraph four or five, respectively, derive the central problem. Then give our answer, the idea behind it and a brief account of how the paper establishes it. **[Conclusions](references/branch-writing.md#conclusion), at least three paragraphs.** Use the first two to interpret the answer and the specific contributions. Close with what they change and the research questions that follow. Count real paragraphs and check their roles before delivery. Preserve the scope of translations and local edits.
+
+Give [every abstract](references/abstract-narrative.md) a concrete scientific tension, a concise account of the work and its contribution, and a reason it matters. Allow modest overruns in early drafts. Keep length checks separate from writing. Explain the physics through the core equations. Collect numerical detail and auxiliary derivations in a linked appendix. In [supporting material](references/prose-conventions.md#citations-in-supporting-material), use numbered citations at the claim. Keep journal names, volume and issue strings and raw identifiers out of the prose. Verify the reference list.
+
+**[Read the assembled paper across sections](references/prl-direct-prose.md#final-manuscript-pass).** Follow each major finding from its premises to the conclusion. Read paragraph endings together for a habit of qualifying every explanation, even in affirmative sentences with different wording. Carry established conditions forward. Keep a qualification where removing it in context would change the inference. Let a mechanism lead to its consequence or end the explanation there. Replace praise with the specific comparison or design choice that matters. Judge by scientific function, preserving technical terms, real uncertainty and the conditions needed by independent readers. Respect limited edits and faithful translations.
+
+**Protect the argument.** Preserve the strongest physical comparison and a dedicated findings overview at the end of the Introduction. The first sentence of Conclusions must state the central physical finding. Unify the mechanism, develop a concrete test or use and explain what generalizes. Check the Introduction (17%–25%) and Conclusions (8%–12%) against the final core prose. [Move supporting detail first](references/branch-writing.md#length-and-cuts), tighten the technical middle next and trim only wording at the ends last. Judge the English itself. Deliver a separate, complete A4 single-column literal Chinese translation with every full English manuscript version.
+
+**Evidence and presentation.** Explain the origin of the decisive comparison and keep the quantitative prediction and consequential uncertainty in the body. Move repeated numbers, secondary formulas, proof detail and routine robustness checks to a [specifically cited appendix or supplement](references/branch-writing.md#core-equations-and-numerical-detail). Verify the destination. Omit redundant issue numbers from ordinary APS entries. For PRL default to separate Supplemental Material. Omit End Matter unless explicitly requested or required by the journal or editor.
+
+### Selecting and drawing figures
+
+**Figures should show physical information that is difficult to convey clearly and concisely in the main text.** Follow the [figure requirements](references/author-requirements.md#figures) throughout.
 
 Begin with the scientific question. Ask what physical change would explain the observation and where competing accounts would differ. Give a clear description of the effect when its cause remains open. A procedure or a counterexample can itself be the main result.
 
@@ -19,21 +41,17 @@ Begin with the scientific question. Ask what physical change would explain the o
 
 **For single-column figures**, [check both edges in the typeset paper](references/paper-composition.md#fit-a-single-column). Bring the visible artwork close to both text margins. Align stacked plot frames exactly and keep them thin. Allow small shifts in y-axis titles, but keep every title clear of the tick numbers in all panels and figures printed at the same width.
 
+Only move a legend outside when no legible internal placement preserves the evidence and labels at final size. Default to no scatter plots, including dense clouds, strips and jitter. Require essential physics in the point pattern that prose, an equation, a small table or a clearer faithful view would lose. [Apply the exception to each panel](references/data-figures.md#when-to-show-individual-points). Check the finished rendering against the data and any visual target. A rejected visual match remains unresolved regardless of technical checks.
+
 **Before drafting a paper**, default to [letting the author choose by section](references/branch-planning.md#choose-figures-and-tables-by-section). Present all recommended figures and tables with their proposed locations, ask which to use in each section and wait for the answer before writing manuscript prose. Honor choices already made or delegated.
 
-## Writing a research paper
+## Procedures
 
-Apply the author's [section structure](references/branch-writing.md#introduction) to full drafts, substantive rewrites and the corresponding sections, including Letters. **Introduction, at least five paragraphs.** Open with the concrete field background. Spend the first three or four paragraphs on the development from original work to the closest theory or experiment. In paragraph four or five, respectively, derive the central problem. Then give our answer, the idea behind it and a brief account of how the paper establishes it. **[Conclusions](references/branch-writing.md#conclusion), at least three paragraphs.** Use the first two to interpret the answer and the specific contributions. Close with what they change and the research questions that follow. Count real paragraphs and check their roles before delivery. Preserve the scope of translations and local edits.
+Use the branches needed for the task. Combine checks only when they cover the same result and requirements. Explicitly requested methods, the figure-selection rules and approval boundaries remain binding.
 
-Give [every abstract](references/abstract-narrative.md) a concrete scientific tension, a concise account of the work and its contribution, and a reason it matters. Allow modest overruns in early drafts. Keep length checks separate from writing. Explain the physics through the core equations. Collect numerical detail and auxiliary derivations in a linked appendix. In [supporting material](references/prose-conventions.md#citations-in-supporting-material), use numbered citations at the claim. Keep journal names, volume and issue strings and raw identifiers out of the prose. Verify the reference list.
+## Recommended forms
 
-**[Protect the abstract, Introduction and Conclusions](references/branch-writing.md#protect-the-abstract-introduction-and-conclusions).** Preserve the field context, physical contrast and overview. Check the Introduction (17%–25%) and Conclusions (8%–12%) against the final core prose. For a body overrun, move supporting detail first, tighten the technical middle next and trim only wording at the ends as a last resort. Judge the reasoning, physical clarity and flow in the English manuscript itself. Deliver a complete, separate A4 single-column literal Chinese translation for the author to read with every full English manuscript version.
-
-**Explain the physical comparison.** Give the comparison that decides the claim. If an equation already relates two sets of estimates, retain only the set needed to interpret that comparison. When the model predicts how the observable differs between cases, keep that quantitative prediction. Explain the physical origin of the pattern or why competing mechanisms remain indistinguishable. Put repeated values, routine robustness analyses, secondary formulas and nonessential proof steps in a [specifically cited appendix or appropriate supplement](references/branch-writing.md#core-equations-and-numerical-detail). Keep consequential sensitivity beside the claim.
-
-**PRL Letters.** Omit End Matter by default. Keep the core argument self-contained and cite the relevant section of the separate Supplemental Material for supporting detail. Use End Matter only when the author explicitly requests it or the journal or editor requires it. Preserve existing material outside the scope of a local edit.
-
-**[Read the assembled paper across sections](references/prl-direct-prose.md#final-manuscript-pass).** Follow each major finding from its premises to the conclusion. Read paragraph endings together for a habit of qualifying every explanation, even in affirmative sentences with different wording. Carry established conditions forward. Keep a qualification where removing it in context would change the inference. Let a mechanism lead to its consequence or end the explanation there. Replace praise with the specific comparison or design choice that matters. Judge by scientific function, preserving technical terms, real uncertainty and the conditions needed by independent readers. Respect limited edits and faithful translations.
+Select the explanation, visual form, layout and palette that best reveal the physics within those limits. Try one column where it preserves the evidence. Treat sample passages, planning questions and worked designs as examples. Keep drafting prompts out of deliverables.
 
 ## Follow the task
 
